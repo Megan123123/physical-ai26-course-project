@@ -1,0 +1,30 @@
+Store   : stores/toyblocks_v2
+Spec    : object_pose  (/home/glows/g04/v2repo/my_specs/object_pose.ttl)
+Episodes: 142
+
+[blue_block] x=3.270..3.390  y=0.760..0.880  covered 9/9 cells (>= 2 each)
+
+[green_block] x=3.390..3.510  y=0.760..0.880  covered 9/9 cells (>= 2 each)
+
+[red_block] x=3.330..3.450  y=0.660..0.780  covered 9/9 cells (>= 2 each)
+
+
+RESULT: coverage spec met
+
+================================================================================
+
+Store   : stores/toyblocks_v2
+Spec    : image_augmentation  (/home/glows/g04/v2repo/my_specs/image_augmentation.ttl)
+Episodes: 142
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 9/9 cells (>= 2 each)
+
+
+RESULT: coverage spec met
+
+Findings written to stores/toyblocks_v2/findings/
+Figures written to stores/toyblocks_v2/figures/ (4):
+  stores/toyblocks_v2/figures/object_pose__blue_block.png
+  stores/toyblocks_v2/figures/object_pose__green_block.png
+  stores/toyblocks_v2/figures/object_pose__red_block.png
+  stores/toyblocks_v2/figures/image_augmentation__rect_light.png

@@ -1,0 +1,345 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix spec: <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/toyblocks_v2> cp:hasGeneralizationAxis spec:object_pose_axis .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose> a cp:Spec ;
+    cp:declaresAxis spec:object_pose_axis ;
+    cp:ingestedAt "2026-12-18T13:31:46+00:00"^^xsd:dateTime ;
+    cp:name "object_pose" ;
+    cp:sourcePath "/home/glows/g04/v2repo/my_specs/object_pose.ttl" ;
+    cp:sourceSha256 "3f79b99877aaa9884ebc92e93956743a9be583673b9d3bd783187e3d0ab0937d" .
+
+spec:blue_block a cp:TaskObject ;
+    cp:name "blue_block" .
+
+spec:blue_block_area a cp:AreaConfiguration ;
+    cp:areaXMax 3.39 ;
+    cp:areaXMin 3.27 ;
+    cp:areaYMax 0.88 ;
+    cp:areaYMin 0.76 ;
+    cp:hasCoverageGrid spec:blue_block_grid .
+
+spec:blue_block_grid a cp:CoverageGrid ;
+    cp:hasCell <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/0>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/1>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/2>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/3>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/4>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/5>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/6>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/7>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/8> ;
+    cp:numCellH 3 ;
+    cp:numCellW 3 .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/0> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.31 ;
+    cp:cellXMin 3.27 ;
+    cp:cellYMax 0.80 ;
+    cp:cellYMin 0.76 ;
+    cp:index "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/1> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.35 ;
+    cp:cellXMin 3.31 ;
+    cp:cellYMax 0.80 ;
+    cp:cellYMin 0.76 ;
+    cp:index "1"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/2> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.39 ;
+    cp:cellXMin 3.35 ;
+    cp:cellYMax 0.80 ;
+    cp:cellYMin 0.76 ;
+    cp:index "2"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/3> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.31 ;
+    cp:cellXMin 3.27 ;
+    cp:cellYMax 0.84 ;
+    cp:cellYMin 0.80 ;
+    cp:index "3"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/4> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.35 ;
+    cp:cellXMin 3.31 ;
+    cp:cellYMax 0.84 ;
+    cp:cellYMin 0.80 ;
+    cp:index "4"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/5> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.39 ;
+    cp:cellXMin 3.35 ;
+    cp:cellYMax 0.84 ;
+    cp:cellYMin 0.80 ;
+    cp:index "5"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/6> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.31 ;
+    cp:cellXMin 3.27 ;
+    cp:cellYMax 0.88 ;
+    cp:cellYMin 0.84 ;
+    cp:index "6"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/7> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.35 ;
+    cp:cellXMin 3.31 ;
+    cp:cellYMax 0.88 ;
+    cp:cellYMin 0.84 ;
+    cp:index "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/8> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.39 ;
+    cp:cellXMin 3.35 ;
+    cp:cellYMax 0.88 ;
+    cp:cellYMin 0.84 ;
+    cp:index "8"^^xsd:nonNegativeInteger .
+
+spec:blue_block_requirement a cp:ObjectPositionRequirement ;
+    cp:hasAreaConfiguration spec:blue_block_area ;
+    cp:hasTaskObject spec:blue_block ;
+    cp:minEpisodesPerCell 2 .
+
+spec:green_block a cp:TaskObject ;
+    cp:name "green_block" .
+
+spec:green_block_area a cp:AreaConfiguration ;
+    cp:areaXMax 3.51 ;
+    cp:areaXMin 3.39 ;
+    cp:areaYMax 0.88 ;
+    cp:areaYMin 0.76 ;
+    cp:hasCoverageGrid spec:green_block_grid .
+
+spec:green_block_grid a cp:CoverageGrid ;
+    cp:hasCell <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/0>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/1>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/2>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/3>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/4>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/5>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/6>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/7>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/8> ;
+    cp:numCellH 3 ;
+    cp:numCellW 3 .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/0> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.43 ;
+    cp:cellXMin 3.39 ;
+    cp:cellYMax 0.80 ;
+    cp:cellYMin 0.76 ;
+    cp:index "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/1> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.47 ;
+    cp:cellXMin 3.43 ;
+    cp:cellYMax 0.80 ;
+    cp:cellYMin 0.76 ;
+    cp:index "1"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/2> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.51 ;
+    cp:cellXMin 3.47 ;
+    cp:cellYMax 0.80 ;
+    cp:cellYMin 0.76 ;
+    cp:index "2"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/3> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.43 ;
+    cp:cellXMin 3.39 ;
+    cp:cellYMax 0.84 ;
+    cp:cellYMin 0.80 ;
+    cp:index "3"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/4> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.47 ;
+    cp:cellXMin 3.43 ;
+    cp:cellYMax 0.84 ;
+    cp:cellYMin 0.80 ;
+    cp:index "4"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/5> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.51 ;
+    cp:cellXMin 3.47 ;
+    cp:cellYMax 0.84 ;
+    cp:cellYMin 0.80 ;
+    cp:index "5"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/6> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.43 ;
+    cp:cellXMin 3.39 ;
+    cp:cellYMax 0.88 ;
+    cp:cellYMin 0.84 ;
+    cp:index "6"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/7> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.47 ;
+    cp:cellXMin 3.43 ;
+    cp:cellYMax 0.88 ;
+    cp:cellYMin 0.84 ;
+    cp:index "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/8> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.51 ;
+    cp:cellXMin 3.47 ;
+    cp:cellYMax 0.88 ;
+    cp:cellYMin 0.84 ;
+    cp:index "8"^^xsd:nonNegativeInteger .
+
+spec:green_block_requirement a cp:ObjectPositionRequirement ;
+    cp:hasAreaConfiguration spec:green_block_area ;
+    cp:hasTaskObject spec:green_block ;
+    cp:minEpisodesPerCell 2 .
+
+spec:red_block a cp:TaskObject ;
+    cp:name "red_block" .
+
+spec:red_block_area a cp:AreaConfiguration ;
+    cp:areaXMax 3.45 ;
+    cp:areaXMin 3.33 ;
+    cp:areaYMax 0.78 ;
+    cp:areaYMin 0.66 ;
+    cp:hasCoverageGrid spec:red_block_grid .
+
+spec:red_block_grid a cp:CoverageGrid ;
+    cp:hasCell <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/0>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/1>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/2>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/3>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/4>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/5>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/6>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/7>,
+        <http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/8> ;
+    cp:numCellH 3 ;
+    cp:numCellW 3 .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/0> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.37 ;
+    cp:cellXMin 3.33 ;
+    cp:cellYMax 0.70 ;
+    cp:cellYMin 0.66 ;
+    cp:index "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/1> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.41 ;
+    cp:cellXMin 3.37 ;
+    cp:cellYMax 0.70 ;
+    cp:cellYMin 0.66 ;
+    cp:index "1"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/2> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:cellXMax 3.45 ;
+    cp:cellXMin 3.41 ;
+    cp:cellYMax 0.70 ;
+    cp:cellYMin 0.66 ;
+    cp:index "2"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/3> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.37 ;
+    cp:cellXMin 3.33 ;
+    cp:cellYMax 0.74 ;
+    cp:cellYMin 0.70 ;
+    cp:index "3"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/4> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.41 ;
+    cp:cellXMin 3.37 ;
+    cp:cellYMax 0.74 ;
+    cp:cellYMin 0.70 ;
+    cp:index "4"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/5> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:cellXMax 3.45 ;
+    cp:cellXMin 3.41 ;
+    cp:cellYMax 0.74 ;
+    cp:cellYMin 0.70 ;
+    cp:index "5"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/6> a cp:Cell ;
+    cp:cellI 0 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.37 ;
+    cp:cellXMin 3.33 ;
+    cp:cellYMax 0.78 ;
+    cp:cellYMin 0.74 ;
+    cp:index "6"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/7> a cp:Cell ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.41 ;
+    cp:cellXMin 3.37 ;
+    cp:cellYMax 0.78 ;
+    cp:cellYMin 0.74 ;
+    cp:index "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/8> a cp:Cell ;
+    cp:cellI 2 ;
+    cp:cellJ 2 ;
+    cp:cellXMax 3.45 ;
+    cp:cellXMin 3.41 ;
+    cp:cellYMax 0.78 ;
+    cp:cellYMin 0.74 ;
+    cp:index "8"^^xsd:nonNegativeInteger .
+
+spec:red_block_requirement a cp:ObjectPositionRequirement ;
+    cp:hasAreaConfiguration spec:red_block_area ;
+    cp:hasTaskObject spec:red_block ;
+    cp:minEpisodesPerCell 2 .
+
+spec:object_pose_axis a cp:ObjectPoseAxis ;
+    cp:hasRequirement spec:blue_block_requirement,
+        spec:green_block_requirement,
+        spec:red_block_requirement .
+

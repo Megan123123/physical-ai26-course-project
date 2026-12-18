@@ -1,0 +1,59 @@
+Store   : stores/toyblocks_v1
+Spec    : object_pose  (/home/glows/physical-ai26-course-project/my_specs/object_pose.ttl)
+Episodes: 32
+
+[blue_block] x=3.270..3.390  y=0.760..0.880  covered 2/9 cells (>= 2 each)
+
+[green_block] x=3.390..3.510  y=0.760..0.880  covered 0/9 cells (>= 2 each)
+
+[red_block] x=3.330..3.450  y=0.660..0.780  covered 0/9 cells (>= 2 each)
+
+VIOLATION 'blue_block' cell (i=0, j=0) x=[3.27, 3.31] y=[0.76, 0.8] has 0 episode(s); needs at least 2  [spec/object_pose/blue_block_grid/cell/0]
+VIOLATION 'blue_block' cell (i=0, j=1) x=[3.27, 3.31] y=[0.8, 0.84] has 0 episode(s); needs at least 2  [spec/object_pose/blue_block_grid/cell/3]
+VIOLATION 'blue_block' cell (i=0, j=2) x=[3.27, 3.31] y=[0.84, 0.88] has 0 episode(s); needs at least 2  [spec/object_pose/blue_block_grid/cell/6]
+VIOLATION 'blue_block' cell (i=1, j=0) x=[3.31, 3.35] y=[0.76, 0.8] has 0 episode(s); needs at least 2  [spec/object_pose/blue_block_grid/cell/1]
+VIOLATION 'blue_block' cell (i=1, j=1) x=[3.31, 3.35] y=[0.8, 0.84] has 0 episode(s); needs at least 2  [spec/object_pose/blue_block_grid/cell/4]
+VIOLATION 'blue_block' cell (i=1, j=2) x=[3.31, 3.35] y=[0.84, 0.88] has 0 episode(s); needs at least 2  [spec/object_pose/blue_block_grid/cell/7]
+VIOLATION 'blue_block' cell (i=2, j=2) x=[3.35, 3.39] y=[0.84, 0.88] has 1 episode(s); needs at least 2  [spec/object_pose/blue_block_grid/cell/8]
+VIOLATION 'green_block' cell (i=0, j=0) x=[3.39, 3.43] y=[0.76, 0.8] has 0 episode(s); needs at least 2  [spec/object_pose/green_block_grid/cell/0]
+VIOLATION 'green_block' cell (i=0, j=1) x=[3.39, 3.43] y=[0.8, 0.84] has 0 episode(s); needs at least 2  [spec/object_pose/green_block_grid/cell/3]
+VIOLATION 'green_block' cell (i=0, j=2) x=[3.39, 3.43] y=[0.84, 0.88] has 0 episode(s); needs at least 2  [spec/object_pose/green_block_grid/cell/6]
+          ... and 15 more VIOLATION lines (all of them are in findings/*.ttl in the store)
+WARNING   Episode 0: initial position of 'green_block' at (3.269409, 0.907129) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 0: initial position of 'red_block' at (3.457064, 0.913) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 10: initial position of 'blue_block' at (3.402174, 0.764801) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 10: initial position of 'green_block' at (3.20454, 0.901055) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 10: initial position of 'red_block' at (3.469197, 0.875389) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 11: initial position of 'green_block' at (3.21379, 0.957398) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 11: initial position of 'red_block' at (3.500221, 0.90565) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 12: initial position of 'blue_block' at (3.390161, 0.782058) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 12: initial position of 'green_block' at (3.248419, 0.916374) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+WARNING   Episode 12: initial position of 'red_block' at (3.469585, 0.881052) is outside the required area; it does not count toward coverage  [toyblocks_v1]
+          ... and 72 more WARNING lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec NOT met
+
+================================================================================
+
+Store   : stores/toyblocks_v1
+Spec    : image_augmentation  (/home/glows/physical-ai26-course-project/my_specs/image_augmentation.ttl)
+Episodes: 32
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 2/9 cells (>= 2 each)
+
+VIOLATION 'rect_light' cell (i=0, j=0) intensity=[2500, 4333.33] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 2  [spec/image_augmentation/rect_light_requirement/cell/0]
+VIOLATION 'rect_light' cell (i=1, j=0) intensity=[4333.33, 6166.67] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 2  [spec/image_augmentation/rect_light_requirement/cell/1]
+VIOLATION 'rect_light' cell (i=2, j=0) intensity=[6166.67, 8000] temperature=[3000, 4166.67] K has 0 episode(s); needs at least 2  [spec/image_augmentation/rect_light_requirement/cell/2]
+VIOLATION 'rect_light' cell (i=0, j=1) intensity=[2500, 4333.33] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 2  [spec/image_augmentation/rect_light_requirement/cell/3]
+VIOLATION 'rect_light' cell (i=2, j=1) intensity=[6166.67, 8000] temperature=[4166.67, 5333.33] K has 0 episode(s); needs at least 2  [spec/image_augmentation/rect_light_requirement/cell/5]
+VIOLATION 'rect_light' cell (i=0, j=2) intensity=[2500, 4333.33] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 2  [spec/image_augmentation/rect_light_requirement/cell/6]
+VIOLATION 'rect_light' cell (i=2, j=2) intensity=[6166.67, 8000] temperature=[5333.33, 6500] K has 0 episode(s); needs at least 2  [spec/image_augmentation/rect_light_requirement/cell/8]
+
+RESULT: coverage spec NOT met
+
+Findings written to stores/toyblocks_v1/findings/
+Figures written to stores/toyblocks_v1/figures/ (4):
+  stores/toyblocks_v1/figures/object_pose__blue_block.png
+  stores/toyblocks_v1/figures/object_pose__green_block.png
+  stores/toyblocks_v1/figures/object_pose__red_block.png
+  stores/toyblocks_v1/figures/image_augmentation__rect_light.png

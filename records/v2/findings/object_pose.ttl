@@ -1,0 +1,63 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/0> cp:episodeCount "25"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/1> cp:episodeCount "16"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/2> cp:episodeCount "6"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/3> cp:episodeCount "17"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/4> cp:episodeCount "14"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/5> cp:episodeCount "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/6> cp:episodeCount "23"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/7> cp:episodeCount "20"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/blue_block_grid/cell/8> cp:episodeCount "14"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/0> cp:episodeCount "4"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/1> cp:episodeCount "13"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/2> cp:episodeCount "23"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/3> cp:episodeCount "14"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/4> cp:episodeCount "20"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/5> cp:episodeCount "9"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/6> cp:episodeCount "18"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/7> cp:episodeCount "21"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/green_block_grid/cell/8> cp:episodeCount "20"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/0> cp:episodeCount "19"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/1> cp:episodeCount "16"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/2> cp:episodeCount "23"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/3> cp:episodeCount "16"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/4> cp:episodeCount "14"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/5> cp:episodeCount "20"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/6> cp:episodeCount "12"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/7> cp:episodeCount "14"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/red_block_grid/cell/8> cp:episodeCount "8"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v2/spec/object_pose/verification> a cp:Verification ;
+    cp:ofSpec <http://taica.course/cp/data/toyblocks_v2/spec/object_pose> ;
+    cp:onDataset <http://taica.course/cp/data/toyblocks_v2> ;
+    cp:passed true ;
+    cp:verifiedAt "2026-12-18T13:32:00+00:00"^^xsd:dateTime .
+

@@ -1,0 +1,269 @@
+Simulator environment active: Python 3.11.16, /home/glows/physical-ai26-course-project/.venv-sim/bin/python
+cat: '/sys/devices/system/cpu/cpu*/cpufreq/scaling_governor': No such file or directory
+[Info] [carb] Logging to file: /home/glows/physical-ai26-course-project/.venv-sim/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261218_083945.log
+2026-12-18T08:39:45Z [242ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-18T08:39:45Z [242ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-18T08:39:45Z [263ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.126.09    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA L40S                      | Yes: 0 |     | 46068   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b9      | 60ed331e.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: 24.04.1 LTS (Noble Numbat) ubuntu, Version: 24.04.1, Kernel: 6.8.0-49-generic
+| Processor: INTEL(R) XEON(R) PLATINUM 8558
+| Cores: 12 | Logical Cores: 12
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 80429 | Free Memory: 77870
+| Total Page/Swap (MB): 4095 | Free Page/Swap: 4095
+|---------------------------------------------------------------------------------------------|
+2026-12-18T08:39:47Z [1,889ms] [Warning] [gpu.foundation.plugin] ECC is enabled on physical device 0
+2026-12-18T08:39:49Z [3,833ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-18T08:39:49Z [3,833ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-18T08:39:49Z [4,190ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-18T08:39:49Z [4,190ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-18T08:39:49Z [4,211ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-18T08:39:49Z [4,211ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-18T08:39:49Z [4,225ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-18T08:39:49Z [4,225ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-18T08:39:49Z [4,230ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-18T08:39:49Z [4,230ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-18T08:39:49Z [4,231ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-18T08:39:49Z [4,231ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-18T08:39:50Z [4,765ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+[INFO][AppLauncher]: Using device: cuda
+[INFO][AppLauncher]: Loading experience file: /home/glows/physical-ai26-course-project/dependencies/IsaacLab/apps/isaaclab.python.headless.rendering.kit
+[INFO]: Parsing configuration from: simulator.tasks.toy_blocks_collection.toy_blocks_collection_env_cfg:ToyBlocksCollectionEnvCfg
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-12-18_08-41-25.log[0m
+[36m======================================================================================[0m
+
+[33m08:41:25 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+2026-12-18T08:39:51Z [6,166ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-12-18T08:39:51Z [6,236ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-18T08:39:57Z [11,755ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-12-18T08:39:57Z [12,089ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-12-18T08:39:57Z [12,089ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-12-18T08:39:57Z [12,090ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+2026-12-18T08:40:31Z [45,560ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id 7
+
+2026-12-18T08:41:28Z [103,512ms] [Warning] [omni.physx.plugin] Prim (/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0000/SM_Clutter_0015_Part_0000_558) belongs to a mesh merge collision and also standalone collision.
+2026-12-18T08:41:28Z [103,512ms] [Warning] [omni.physx.plugin] Prim (/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0001/SM_Clutter_0014_Part_0000_559) belongs to a mesh merge collision and also standalone collision.
+2026-12-18T08:41:28Z [103,512ms] [Warning] [omni.physx.plugin] Prim (/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0002/SM_Clutter_0013_Part_0000_560) belongs to a mesh merge collision and also standalone collision.
+2026-12-18T08:41:31Z [106,279ms] [Warning] [rtx.neuraylib.plugin] [MDLC:COMPILER]   1.0   MDLC   comp warn : file:/home/glows/physical-ai26-course-project/packages/simulator/assets/scenes/table_0000/Materials/M_BaseMaterial_twosided.mdl(278,8): C350 unused let temporary 'SurfaceThickness_mdl'
+2026-12-18T08:41:36Z [110,588ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0002/SM_Clutter_0013_Part_0000_560' has corrupted data in primvar 'displayOpacity': buffer size 1 doesn't match expected size 612 in faceVarying primvars
+2026-12-18T08:41:36Z [110,588ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0002/SM_Clutter_0013_Part_0000_560' has corrupted data in primvar 'displayColor': buffer size 1 doesn't match expected size 612 in faceVarying primvars
+2026-12-18T08:41:36Z [110,588ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0001/SM_Clutter_0014_Part_0000_559' has corrupted data in primvar 'displayOpacity': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-18T08:41:36Z [110,588ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0001/SM_Clutter_0014_Part_0000_559' has corrupted data in primvar 'displayColor': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-18T08:41:36Z [110,589ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0000/SM_Clutter_0015_Part_0000_558' has corrupted data in primvar 'displayOpacity': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-18T08:41:36Z [110,589ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0000/SM_Clutter_0015_Part_0000_558' has corrupted data in primvar 'displayColor': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-18T08:41:39Z [113,967ms] [Warning] [rtx.postprocessing.plugin] DLSS increasing input dimensions: Render resolution of (371, 278) is below minimal input resolution of 300.
+2026-12-18T08:41:44Z [118,770ms] [Warning] [carb] Client gpu.foundation.plugin has acquired [gpu::unstable::IMemoryBudgetManagerFactory v0.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 1
+	Physics step-size     : 0.016666666666666666
+	Rendering step-size   : 0.016666666666666666
+	Environment step-size : 0.016666666666666666
+[INFO]: Time taken for scene creation : 2.753865 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 1
+	Environment spacing   : 15.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+[INFO]: Time taken for simulation start : 11.721788 seconds
+[INFO] Command Manager:  <CommandManager> contains 0 active terms.
++------------------------+
+|  Active Command Terms  |
++--------+-------+-------+
+| Index  | Name  |  Type |
++--------+-------+-------+
++--------+-------+-------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++---------+---------------------------+
+|  Index  | Name                      |
++---------+---------------------------+
+|    0    | reset_all                 |
+|    1    | domain_randomize_0        |
+|    2    | domain_randomize_1        |
+|    3    | domain_randomize_2        |
++---------+---------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 5 active terms.
++--------------------------------------------------+
+|              Active Recorder Terms               |
++-------+------------------------------------------+
+| Index | Name                                     |
++-------+------------------------------------------+
+|   0   | record_initial_state                     |
+|   1   | record_post_step_states                  |
+|   2   | record_pre_step_actions                  |
+|   3   | record_pre_step_flat_policy_observations |
+|   4   | record_post_step_processed_actions       |
++-------+------------------------------------------+
+
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 8)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         7 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------+
+|  Active Observation Terms in Group: 'policy'  |
++--------+--------------------+-----------------+
+| Index  | Name               |      Shape      |
++--------+--------------------+-----------------+
+|   0    | joint_pos          |       (9,)      |
+|   1    | joint_vel          |       (9,)      |
+|   2    | joint_pos_rel      |       (9,)      |
+|   3    | joint_vel_rel      |       (9,)      |
+|   4    | actions            |       (8,)      |
+|   5    | wrist              |  (480, 640, 3)  |
+|   6    | front              |  (480, 640, 3)  |
+|   7    | joint_pos_target   |       (9,)      |
++--------+--------------------+-----------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 1 active terms.
++----------------------------+
+|  Active Termination Terms  |
++-------+---------+----------+
+| Index | Name    | Time Out |
++-------+---------+----------+
+|   0   | success |  False   |
++-------+---------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 0 active terms.
++-----------------------+
+|  Active Reward Terms  |
++-------+------+--------+
+| Index | Name | Weight |
++-------+------+--------+
++-------+------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++----------------------+
+| Active Curriculum Terms |
++-----------+----------+
+|   Index   | Name     |
++-----------+----------+
++-----------+----------+
+
+[INFO]: Completed setting up the environment...
+Start Recording!!!
+Episode failed!
+Stop Recording!!!
+[91m[Data Usage]1/5 fail.[0m
+Start Recording!!!
+Episode success!
+Stop Recording!!!
+Map:   0%|          | 0/2425 [00:00<?, ? examples/s]Map:   2%|▏         | 51/2425 [00:00<00:04, 483.24 examples/s]Map:   4%|▍         | 103/2425 [00:00<00:04, 499.52 examples/s]Map:   6%|▋         | 155/2425 [00:00<00:04, 504.96 examples/s]Map:   9%|▊         | 207/2425 [00:00<00:04, 508.74 examples/s]Map:  11%|█         | 259/2425 [00:00<00:04, 508.05 examples/s]Map:  13%|█▎        | 311/2425 [00:00<00:04, 510.64 examples/s]Map:  15%|█▍        | 363/2425 [00:00<00:04, 510.28 examples/s]Map:  17%|█▋        | 415/2425 [00:00<00:03, 510.58 examples/s]Map:  19%|█▉        | 467/2425 [00:00<00:03, 512.28 examples/s]Map:  21%|██▏       | 519/2425 [00:01<00:03, 511.95 examples/s]Map:  24%|██▎       | 571/2425 [00:01<00:03, 512.76 examples/s]Map:  26%|██▌       | 623/2425 [00:01<00:03, 512.11 examples/s]Map:  28%|██▊       | 675/2425 [00:01<00:03, 512.80 examples/s]Map:  30%|██▉       | 727/2425 [00:01<00:03, 511.06 examples/s]Map:  32%|███▏      | 779/2425 [00:01<00:03, 511.71 examples/s]Map:  34%|███▍      | 831/2425 [00:01<00:03, 510.77 examples/s]Map:  36%|███▋      | 883/2425 [00:01<00:03, 511.77 examples/s]Map:  39%|███▊      | 935/2425 [00:01<00:02, 510.36 examples/s]Map:  41%|████      | 987/2425 [00:01<00:02, 511.69 examples/s]Map:  43%|████▎     | 1052/2425 [00:02<00:02, 460.87 examples/s]Map:  45%|████▌     | 1103/2425 [00:02<00:02, 472.67 examples/s]Map:  48%|████▊     | 1155/2425 [00:02<00:02, 484.01 examples/s]Map:  50%|████▉     | 1207/2425 [00:02<00:02, 491.12 examples/s]Map:  52%|█████▏    | 1259/2425 [00:02<00:02, 497.63 examples/s]Map:  54%|█████▍    | 1311/2425 [00:02<00:02, 503.16 examples/s]Map:  56%|█████▌    | 1363/2425 [00:02<00:02, 507.25 examples/s]Map:  58%|█████▊    | 1415/2425 [00:02<00:01, 508.91 examples/s]Map:  60%|██████    | 1467/2425 [00:02<00:01, 510.55 examples/s]Map:  63%|██████▎   | 1519/2425 [00:03<00:01, 511.72 examples/s]Map:  65%|██████▍   | 1571/2425 [00:03<00:01, 512.95 examples/s]Map:  67%|██████▋   | 1623/2425 [00:03<00:01, 511.74 examples/s]Map:  69%|██████▉   | 1675/2425 [00:03<00:01, 511.76 examples/s]Map:  72%|███████▏  | 1750/2425 [00:03<00:01, 504.60 examples/s]Map:  74%|███████▍  | 1801/2425 [00:03<00:01, 503.62 examples/s]Map:  77%|███████▋  | 1877/2425 [00:03<00:01, 500.17 examples/s]Map:  80%|███████▉  | 1929/2425 [00:03<00:00, 503.80 examples/s]Map:  82%|████████▏ | 1981/2425 [00:03<00:00, 505.48 examples/s]Map:  84%|████████▍ | 2048/2425 [00:04<00:00, 464.21 examples/s]Map:  87%|████████▋ | 2100/2425 [00:04<00:00, 476.57 examples/s]Map:  89%|████████▊ | 2151/2425 [00:04<00:00, 484.48 examples/s]Map:  91%|█████████ | 2203/2425 [00:04<00:00, 492.73 examples/s]Map:  93%|█████████▎| 2255/2425 [00:04<00:00, 497.65 examples/s]Map:  95%|█████████▌| 2307/2425 [00:04<00:00, 502.96 examples/s]Map:  97%|█████████▋| 2358/2425 [00:04<00:00, 503.71 examples/s]Map:  99%|█████████▉| 2410/2425 [00:04<00:00, 507.26 examples/s]Map: 100%|██████████| 2425/2425 [00:04<00:00, 499.93 examples/s]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+Svt[info]: -------------------------------------------
+Svt[warn]: Preset M12 is mapped to M10.
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 76
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 60 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+Svt[info]: Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+Svt[info]: -------------------------------------------
+Svt[warn]: Preset M12 is mapped to M10.
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 76
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 60 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+Svt[info]: Svt[info]: -------------------------------------------
+[92m[Data Usage]2/5 success.[0m
+Start Recording!!!
+Episode failed!
+Stop Recording!!!
+[91m[Data Usage]3/5 fail.[0m
+Start Recording!!!
+Episode success!
+Stop Recording!!!
+Map:   0%|          | 0/2425 [00:00<?, ? examples/s]Map:   4%|▍         | 93/2425 [00:00<00:02, 906.97 examples/s]Map:   8%|▊         | 186/2425 [00:00<00:02, 912.97 examples/s]Map:  12%|█▏        | 280/2425 [00:00<00:02, 921.54 examples/s]Map:  16%|█▌        | 376/2425 [00:00<00:02, 929.95 examples/s]Map:  19%|█▉        | 472/2425 [00:00<00:02, 936.93 examples/s]Map:  23%|██▎       | 567/2425 [00:00<00:01, 937.31 examples/s]Map:  27%|██▋       | 663/2425 [00:00<00:01, 940.45 examples/s]Map:  31%|███▏      | 758/2425 [00:00<00:01, 939.50 examples/s]Map:  35%|███▌      | 856/2425 [00:00<00:01, 947.92 examples/s]Map:  39%|███▉      | 953/2425 [00:01<00:01, 950.71 examples/s]Map:  45%|████▌     | 1093/2425 [00:01<00:01, 872.05 examples/s]Map:  49%|████▉     | 1189/2425 [00:01<00:01, 893.01 examples/s]Map:  53%|█████▎    | 1281/2425 [00:01<00:01, 896.37 examples/s]Map:  57%|█████▋    | 1378/2425 [00:01<00:01, 914.23 examples/s]Map:  61%|██████    | 1473/2425 [00:01<00:01, 923.11 examples/s]Map:  65%|██████▍   | 1570/2425 [00:01<00:00, 933.31 examples/s]Map:  69%|██████▊   | 1667/2425 [00:01<00:00, 942.67 examples/s]Map:  73%|███████▎  | 1765/2425 [00:01<00:00, 951.53 examples/s]Map:  77%|███████▋  | 1862/2425 [00:02<00:00, 952.19 examples/s]Map:  81%|████████  | 1958/2425 [00:02<00:00, 953.47 examples/s]Map:  86%|████████▌ | 2087/2425 [00:02<00:00, 888.99 examples/s]Map:  90%|█████████ | 2183/2425 [00:02<00:00, 906.51 examples/s]Map:  94%|█████████▍| 2280/2425 [00:02<00:00, 920.34 examples/s]Map:  98%|█████████▊| 2376/2425 [00:02<00:00, 929.66 examples/s]Map: 100%|██████████| 2425/2425 [00:02<00:00, 920.11 examples/s]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+Svt[info]: -------------------------------------------
+Svt[warn]: Preset M12 is mapped to M10.
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 76
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 60 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+Svt[info]: Svt[info]: -------------------------------------------
+[mp4 @ 0x5763546eab00] Starting second pass: moving the moov atom to the beginning of the file
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+Svt[info]: -------------------------------------------
+Svt[warn]: Preset M12 is mapped to M10.
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 76
+Svt[info]: [asm level on system : up to avx512icl]
+Svt[info]: [asm level selected : up to avx512icl]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 60 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+Svt[info]: Svt[info]: -------------------------------------------
+[mp4 @ 0x57635f8cccc0] Starting second pass: moving the moov atom to the beginning of the file
+/home/glows/miniconda3/envs/env_isaaclab/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
