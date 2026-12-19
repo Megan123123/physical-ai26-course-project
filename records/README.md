@@ -32,6 +32,7 @@ A cell counts as covered when at least 2 episodes start in it.
 - `v1/`, `v2/`: output of `scripts/store.py ingest` and `verify` (`dataset.ttl`, `specs/`, `findings/`, `figures/`), and `logs/` of recording, verification and upload.
 - `test/`: logs of the short test recordings made before each version.
 - `setup/`: scripts and package versions of the recording machine.
+- [`rollout/`](rollout/README.md): evaluation of the policies trained on the two datasets.
 
 ## Recording machine
 

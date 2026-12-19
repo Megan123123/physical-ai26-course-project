@@ -1,0 +1,189 @@
+Simulator environment active: Python 3.11.16, /home/glows/physical-ai26-course-project/.venv-sim/bin/python
+START 2026-12-19 12:53:35
+[INFO][AppLauncher]: Using device: cuda
+[INFO][AppLauncher]: Loading experience file: /home/glows/physical-ai26-course-project/dependencies/IsaacLab/apps/isaaclab.python.headless.rendering.kit
+[Info] [carb] Logging to file: /home/glows/physical-ai26-course-project/.venv-sim/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261219_125335.log
+2026-12-19T12:53:36Z [287ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-19T12:53:36Z [287ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-19T12:53:36Z [318ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.126.09    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA L40S                      | Yes: 0 |     | 46068   MB | 10de      | 0          |
+|     |                                  |        |     |            | 26b9      | a40d88a2.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: 24.04.1 LTS (Noble Numbat) ubuntu, Version: 24.04.1, Kernel: 6.8.0-49-generic
+| Processor: INTEL(R) XEON(R) PLATINUM 8558
+| Cores: 12 | Logical Cores: 12
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 80429 | Free Memory: 77604
+| Total Page/Swap (MB): 4095 | Free Page/Swap: 4095
+|---------------------------------------------------------------------------------------------|
+cat: '/sys/devices/system/cpu/cpu*/cpufreq/scaling_governor': No such file or directory
+2026-12-19T12:53:39Z [3,031ms] [Warning] [gpu.foundation.plugin] ECC is enabled on physical device 0
+2026-12-19T12:53:41Z [5,753ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-19T12:53:41Z [5,753ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-19T12:53:42Z [6,073ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-19T12:53:42Z [6,073ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-19T12:53:42Z [6,092ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-19T12:53:42Z [6,092ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-19T12:53:42Z [6,106ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-19T12:53:42Z [6,106ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-19T12:53:42Z [6,110ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-19T12:53:42Z [6,110ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-19T12:53:42Z [6,112ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-12-19T12:53:42Z [6,112ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-12-19T12:53:42Z [6,788ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+2026-12-19T12:53:44Z [8,367ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-12-19T12:53:44Z [8,435ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-19T12:53:50Z [14,546ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-12-19T12:53:50Z [14,999ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-12-19T12:53:50Z [14,999ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-12-19T12:53:50Z [15,001ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+2026-12-19T12:54:38Z [62,242ms] [Warning] [omni.fabric.plugin] Warning: attribute viewPickingId not found for bucket id 7
+
+[INFO]: Parsing configuration from: _physicalai_external_task_230f1b9aaf794f9fa7e1cc43a8c05a59:ToyBlocksCollectionEvalEnvCfg
+[rollout] seed = 42
+[rollout] episode_length_s = 60
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-12-19_12-56-00.log[0m
+[36m======================================================================================[0m
+
+[33m12:56:00 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 42
+	Physics step-size     : 0.016666666666666666
+	Rendering step-size   : 0.016666666666666666
+	Environment step-size : 0.016666666666666666
+[INFO]: Time taken for scene creation : 22.638864 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 1
+	Environment spacing   : 15.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+2026-12-19T12:56:24Z [168,512ms] [Warning] [omni.physx.plugin] Prim (/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0000/SM_Clutter_0015_Part_0000_558) belongs to a mesh merge collision and also standalone collision.
+2026-12-19T12:56:24Z [168,513ms] [Warning] [omni.physx.plugin] Prim (/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0001/SM_Clutter_0014_Part_0000_559) belongs to a mesh merge collision and also standalone collision.
+2026-12-19T12:56:24Z [168,513ms] [Warning] [omni.physx.plugin] Prim (/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0002/SM_Clutter_0013_Part_0000_560) belongs to a mesh merge collision and also standalone collision.
+2026-12-19T12:56:29Z [173,946ms] [Warning] [rtx.neuraylib.plugin] [MDLC:COMPILER]   1.0   MDLC   comp warn : file:/home/glows/physical-ai26-course-project/packages/simulator/assets/scenes/table_0000/Materials/M_BaseMaterial_twosided.mdl(278,8): C350 unused let temporary 'SurfaceThickness_mdl'
+2026-12-19T12:56:34Z [178,570ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0002/SM_Clutter_0013_Part_0000_560' has corrupted data in primvar 'displayOpacity': buffer size 1 doesn't match expected size 612 in faceVarying primvars
+2026-12-19T12:56:34Z [178,570ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0002/SM_Clutter_0013_Part_0000_560' has corrupted data in primvar 'displayColor': buffer size 1 doesn't match expected size 612 in faceVarying primvars
+2026-12-19T12:56:34Z [178,570ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0001/SM_Clutter_0014_Part_0000_559' has corrupted data in primvar 'displayOpacity': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-19T12:56:34Z [178,570ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0001/SM_Clutter_0014_Part_0000_559' has corrupted data in primvar 'displayColor': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-19T12:56:34Z [178,570ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0000/SM_Clutter_0015_Part_0000_558' has corrupted data in primvar 'displayOpacity': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-19T12:56:34Z [178,570ms] [Warning] [omni.hydra] Mesh '/World/envs/env_0/Scene/table/Meshes/table_0000/mesh_0000/SM_Clutter_0015_Part_0000_558' has corrupted data in primvar 'displayColor': buffer size 1 doesn't match expected size 768 in faceVarying primvars
+2026-12-19T12:56:39Z [183,125ms] [Warning] [rtx.postprocessing.plugin] DLSS increasing input dimensions: Render resolution of (371, 278) is below minimal input resolution of 300.
+[INFO]: Time taken for simulation start : 16.911418 seconds
+[INFO] Command Manager:  <CommandManager> contains 0 active terms.
++------------------------+
+|  Active Command Terms  |
++--------+-------+-------+
+| Index  | Name  |  Type |
++--------+-------+-------+
++--------+-------+-------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++---------+---------------------------+
+|  Index  | Name                      |
++---------+---------------------------+
+|    0    | reset_all                 |
+|    1    | domain_randomize_0        |
+|    2    | domain_randomize_1        |
+|    3    | domain_randomize_2        |
++---------+---------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 8)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         7 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------+
+|  Active Observation Terms in Group: 'policy'  |
++--------+--------------------+-----------------+
+| Index  | Name               |      Shape      |
++--------+--------------------+-----------------+
+|   0    | joint_pos          |       (9,)      |
+|   1    | joint_vel          |       (9,)      |
+|   2    | joint_pos_rel      |       (9,)      |
+|   3    | joint_vel_rel      |       (9,)      |
+|   4    | actions            |       (8,)      |
+|   5    | wrist              |  (480, 640, 3)  |
+|   6    | front              |  (480, 640, 3)  |
+|   7    | joint_pos_target   |       (9,)      |
++--------+--------------------+-----------------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++-----------------------------+
+|   Active Termination Terms  |
++-------+----------+----------+
+| Index | Name     | Time Out |
++-------+----------+----------+
+|   0   | time_out |   True   |
+|   1   | success  |  False   |
++-------+----------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 0 active terms.
++-----------------------+
+|  Active Reward Terms  |
++-------+------+--------+
+| Index | Name | Weight |
++-------+------+--------+
++-------+------+--------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 0 active terms.
++----------------------+
+| Active Curriculum Terms |
++-----------+----------+
+|   Index   | Name     |
++-----------+----------+
++-----------+----------+
+
+[INFO]: Completed setting up the environment...
+[rollout] warming up renderer (20 app updates)...
+[rollout] resetting environment...
+[rollout] per-episode log: outputs/rollout/20261219-125641.jsonl
+[rollout] env.reset() returned
+[rollout] camera_infos = {'wrist': (480, 640), 'front': (480, 640)}; loading policy...
+Loading local LeRobot policy 'act' from checkpoints/act_v1...
+[rollout] stripped LeRobot-incompatible config fields: ['use_peft']
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /home/glows/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  0%|          | 0.00/44.7M [00:00<?, ?B/s]  1%|          | 256k/44.7M [00:00<00:18, 2.51MB/s]  1%|▏         | 640k/44.7M [00:00<00:17, 2.68MB/s]  2%|▏         | 1.00M/44.7M [00:00<00:18, 2.41MB/s]  3%|▎         | 1.25M/44.7M [00:00<00:19, 2.36MB/s]  3%|▎         | 1.50M/44.7M [00:00<00:18, 2.43MB/s]  4%|▍         | 1.75M/44.7M [00:00<00:18, 2.39MB/s]  5%|▍         | 2.12M/44.7M [00:00<00:18, 2.45MB/s]  6%|▌         | 2.50M/44.7M [00:01<00:17, 2.57MB/s]  6%|▋         | 2.88M/44.7M [00:01<00:16, 2.71MB/s]  7%|▋         | 3.25M/44.7M [00:01<00:15, 2.82MB/s]  8%|▊         | 3.62M/44.7M [00:01<00:15, 2.72MB/s]  9%|▉         | 4.00M/44.7M [00:01<00:15, 2.73MB/s] 10%|▉         | 4.38M/44.7M [00:01<00:16, 2.62MB/s] 11%|█         | 4.75M/44.7M [00:01<00:17, 2.46MB/s] 11%|█         | 5.00M/44.7M [00:02<00:18, 2.25MB/s] 12%|█▏        | 5.25M/44.7M [00:02<00:17, 2.30MB/s] 12%|█▏        | 5.50M/44.7M [00:02<00:18, 2.27MB/s] 13%|█▎        | 5.75M/44.7M [00:02<00:18, 2.24MB/s] 13%|█▎        | 6.00M/44.7M [00:02<00:17, 2.29MB/s] 14%|█▍        | 6.25M/44.7M [00:02<00:17, 2.33MB/s] 15%|█▍        | 6.50M/44.7M [00:02<00:16, 2.39MB/s] 15%|█▌        | 6.75M/44.7M [00:02<00:16, 2.43MB/s] 16%|█▌        | 7.00M/44.7M [00:03<00:17, 2.23MB/s] 16%|█▌        | 7.25M/44.7M [00:03<00:17, 2.28MB/s] 17%|█▋        | 7.50M/44.7M [00:03<00:17, 2.25MB/s] 17%|█▋        | 7.75M/44.7M [00:03<00:17, 2.17MB/s] 18%|█▊        | 8.00M/44.7M [00:03<00:16, 2.26MB/s] 18%|█▊        | 8.25M/44.7M [00:03<00:17, 2.23MB/s] 19%|█▉        | 8.50M/44.7M [00:03<00:17, 2.22MB/s] 20%|█▉        | 8.75M/44.7M [00:03<00:17, 2.15MB/s] 20%|██        | 9.00M/44.7M [00:03<00:17, 2.10MB/s] 21%|██        | 9.25M/44.7M [00:04<00:18, 2.04MB/s] 21%|██▏       | 9.50M/44.7M [00:04<00:18, 1.94MB/s] 22%|██▏       | 9.75M/44.7M [00:04<00:19, 1.84MB/s] 22%|██▏       | 10.0M/44.7M [00:04<00:22, 1.62MB/s] 23%|██▎       | 10.2M/44.7M [00:04<00:21, 1.72MB/s] 24%|██▎       | 10.5M/44.7M [00:04<00:20, 1.71MB/s] 24%|██▍       | 10.8M/44.7M [00:05<00:21, 1.69MB/s] 25%|██▍       | 11.0M/44.7M [00:05<00:20, 1.76MB/s] 25%|██▌       | 11.2M/44.7M [00:05<00:20, 1.70MB/s] 26%|██▌       | 11.5M/44.7M [00:05<00:20, 1.74MB/s] 26%|██▋       | 11.8M/44.7M [00:05<00:19, 1.75MB/s] 27%|██▋       | 12.0M/44.7M [00:05<00:20, 1.71MB/s] 27%|██▋       | 12.2M/44.7M [00:05<00:18, 1.89MB/s] 28%|██▊       | 12.5M/44.7M [00:06<00:16, 2.02MB/s] 29%|██▉       | 12.9M/44.7M [00:06<00:14, 2.25MB/s] 29%|██▉       | 13.1M/44.7M [00:06<00:14, 2.22MB/s] 30%|███       | 13.5M/44.7M [00:06<00:14, 2.31MB/s] 31%|███       | 13.8M/44.7M [00:06<00:14, 2.31MB/s] 32%|███▏      | 14.1M/44.7M [00:06<00:13, 2.34MB/s] 32%|███▏      | 14.5M/44.7M [00:06<00:12, 2.60MB/s] 33%|███▎      | 14.9M/44.7M [00:06<00:11, 2.73MB/s] 34%|███▍      | 15.2M/44.7M [00:07<00:10, 2.91MB/s] 35%|███▍      | 15.6M/44.7M [00:07<00:11, 2.73MB/s] 36%|███▌      | 16.0M/44.7M [00:07<00:11, 2.69MB/s] 37%|███▋      | 16.4M/44.7M [00:07<00:11, 2.63MB/s] 38%|███▊      | 16.8M/44.7M [00:07<00:10, 2.69MB/s] 38%|███▊      | 17.1M/44.7M [00:07<00:12, 2.34MB/s] 39%|███▉      | 17.4M/44.7M [00:08<00:12, 2.36MB/s] 39%|███▉      | 17.6M/44.7M [00:08<00:12, 2.32MB/s] 40%|████      | 17.9M/44.7M [00:08<00:13, 2.02MB/s] 41%|████      | 18.1M/44.7M [00:08<00:13, 2.12MB/s] 41%|████      | 18.4M/44.7M [00:08<00:13, 2.07MB/s] 42%|████▏     | 18.6M/44.7M [00:08<00:13, 2.03MB/s] 42%|████▏     | 18.9M/44.7M [00:08<00:14, 1.89MB/s] 43%|████▎     | 19.1M/44.7M [00:09<00:14, 1.86MB/s] 43%|████▎     | 19.4M/44.7M [00:09<00:15, 1.66MB/s] 44%|████▍     | 19.6M/44.7M [00:09<00:14, 1.78MB/s] 45%|████▍     | 19.9M/44.7M [00:09<00:15, 1.66MB/s] 45%|████▌     | 20.1M/44.7M [00:09<00:16, 1.55MB/s] 46%|████▌     | 20.4M/44.7M [00:09<00:16, 1.55MB/s] 46%|████▌     | 20.6M/44.7M [00:10<00:16, 1.49MB/s] 47%|████▋     | 20.9M/44.7M [00:10<00:18, 1.36MB/s] 47%|████▋     | 21.1M/44.7M [00:10<00:18, 1.31MB/s] 48%|████▊     | 21.4M/44.7M [00:10<00:19, 1.24MB/s] 48%|████▊     | 21.5M/44.7M [00:10<00:19, 1.25MB/s] 48%|████▊     | 21.6M/44.7M [00:10<00:19, 1.23MB/s] 49%|████▊     | 21.8M/44.7M [00:11<00:19, 1.22MB/s] 49%|████▉     | 21.9M/44.7M [00:11<00:20, 1.15MB/s] 49%|████▉     | 22.0M/44.7M [00:11<00:20, 1.15MB/s] 50%|████▉     | 22.1M/44.7M [00:11<00:20, 1.17MB/s] 50%|████▉     | 22.2M/44.7M [00:11<00:21, 1.10MB/s] 50%|█████     | 22.5M/44.7M [00:11<00:19, 1.17MB/s] 51%|█████     | 22.6M/44.7M [00:11<00:20, 1.11MB/s] 51%|█████     | 22.8M/44.7M [00:12<00:20, 1.13MB/s] 51%|█████     | 22.9M/44.7M [00:12<00:22, 1.01MB/s] 51%|█████▏    | 23.0M/44.7M [00:12<00:25, 890kB/s]  52%|█████▏    | 23.1M/44.7M [00:12<00:24, 924kB/s] 52%|█████▏    | 23.2M/44.7M [00:12<00:23, 943kB/s] 53%|█████▎    | 23.5M/44.7M [00:12<00:20, 1.09MB/s] 53%|█████▎    | 23.8M/44.7M [00:13<00:17, 1.27MB/s] 53%|█████▎    | 23.9M/44.7M [00:13<00:17, 1.24MB/s] 54%|█████▍    | 24.1M/44.7M [00:13<00:16, 1.31MB/s] 54%|█████▍    | 24.2M/44.7M [00:13<00:16, 1.29MB/s] 55%|█████▍    | 24.5M/44.7M [00:13<00:16, 1.25MB/s] 55%|█████▌    | 24.6M/44.7M [00:13<00:18, 1.13MB/s] 55%|█████▌    | 24.8M/44.7M [00:13<00:20, 1.01MB/s] 56%|█████▌    | 24.9M/44.7M [00:14<00:19, 1.06MB/s] 56%|█████▌    | 25.0M/44.7M [00:14<00:20, 997kB/s]  56%|█████▋    | 25.1M/44.7M [00:14<00:23, 891kB/s] 57%|█████▋    | 25.2M/44.7M [00:14<00:23, 862kB/s] 57%|█████▋    | 25.4M/44.7M [00:14<00:25, 791kB/s] 57%|█████▋    | 25.5M/44.7M [00:15<00:27, 728kB/s] 57%|█████▋    | 25.6M/44.7M [00:15<00:27, 713kB/s] 58%|█████▊    | 25.8M/44.7M [00:15<00:27, 710kB/s] 58%|█████▊    | 25.9M/44.7M [00:15<00:26, 745kB/s] 58%|█████▊    | 26.0M/44.7M [00:15<00:23, 831kB/s] 59%|█████▉    | 26.2M/44.7M [00:15<00:17, 1.09MB/s] 59%|█████▉    | 26.5M/44.7M [00:15<00:13, 1.36MB/s] 60%|█████▉    | 26.8M/44.7M [00:16<00:11, 1.61MB/s] 61%|██████    | 27.1M/44.7M [00:16<00:09, 2.02MB/s] 62%|██████▏   | 27.5M/44.7M [00:16<00:07, 2.30MB/s] 62%|██████▏   | 27.9M/44.7M [00:16<00:06, 2.58MB/s] 63%|██████▎   | 28.2M/44.7M [00:16<00:06, 2.66MB/s] 64%|██████▍   | 28.6M/44.7M [00:16<00:06, 2.75MB/s] 65%|██████▍   | 29.0M/44.7M [00:16<00:05, 2.77MB/s] 66%|██████▌   | 29.4M/44.7M [00:16<00:05, 2.70MB/s] 67%|██████▋   | 29.8M/44.7M [00:17<00:06, 2.60MB/s] 67%|██████▋   | 30.1M/44.7M [00:17<00:05, 2.54MB/s] 68%|██████▊   | 30.4M/44.7M [00:17<00:05, 2.54MB/s] 69%|██████▊   | 30.6M/44.7M [00:17<00:05, 2.53MB/s] 69%|██████▉   | 31.0M/44.7M [00:17<00:05, 2.55MB/s] 71%|███████   | 31.5M/44.7M [00:17<00:04, 3.07MB/s] 72%|███████▏  | 32.0M/44.7M [00:17<00:04, 3.30MB/s] 73%|███████▎  | 32.6M/44.7M [00:18<00:03, 3.79MB/s] 74%|███████▍  | 33.0M/44.7M [00:18<00:03, 3.58MB/s] 75%|███████▌  | 33.5M/44.7M [00:18<00:03, 3.81MB/s] 76%|███████▌  | 33.9M/44.7M [00:18<00:03, 3.72MB/s] 77%|███████▋  | 34.2M/44.7M [00:18<00:02, 3.73MB/s] 78%|███████▊  | 34.8M/44.7M [00:18<00:02, 3.86MB/s] 79%|███████▉  | 35.2M/44.7M [00:18<00:02, 3.97MB/s] 80%|████████  | 35.8M/44.7M [00:18<00:02, 3.78MB/s] 81%|████████  | 36.1M/44.7M [00:19<00:02, 3.70MB/s] 82%|████████▏ | 36.6M/44.7M [00:19<00:02, 3.77MB/s] 83%|████████▎ | 37.0M/44.7M [00:19<00:02, 3.67MB/s] 84%|████████▎ | 37.4M/44.7M [00:19<00:02, 3.53MB/s] 85%|████████▍ | 37.8M/44.7M [00:19<00:02, 3.30MB/s] 85%|████████▌ | 38.1M/44.7M [00:19<00:02, 3.01MB/s] 86%|████████▌ | 38.5M/44.7M [00:19<00:02, 3.01MB/s] 87%|████████▋ | 38.9M/44.7M [00:20<00:02, 2.74MB/s] 88%|████████▊ | 39.2M/44.7M [00:20<00:02, 2.63MB/s] 89%|████████▊ | 39.6M/44.7M [00:20<00:02, 2.54MB/s] 89%|████████▉ | 39.9M/44.7M [00:20<00:02, 2.44MB/s] 90%|████████▉ | 40.1M/44.7M [00:20<00:02, 2.33MB/s] 90%|█████████ | 40.4M/44.7M [00:20<00:02, 2.22MB/s] 91%|█████████ | 40.6M/44.7M [00:20<00:01, 2.14MB/s] 92%|█████████▏| 40.9M/44.7M [00:21<00:02, 1.98MB/s] 92%|█████████▏| 41.1M/44.7M [00:21<00:01, 1.98MB/s] 93%|█████████▎| 41.4M/44.7M [00:21<00:01, 1.87MB/s] 93%|█████████▎| 41.6M/44.7M [00:21<00:01, 1.82MB/s] 94%|█████████▍| 41.9M/44.7M [00:21<00:01, 1.72MB/s] 94%|█████████▍| 42.1M/44.7M [00:21<00:01, 1.65MB/s] 95%|█████████▍| 42.4M/44.7M [00:21<00:01, 1.71MB/s] 95%|█████████▌| 42.6M/44.7M [00:22<00:01, 1.77MB/s] 96%|█████████▌| 42.9M/44.7M [00:22<00:00, 1.94MB/s] 97%|█████████▋| 43.1M/44.7M [00:22<00:00, 2.04MB/s] 97%|█████████▋| 43.5M/44.7M [00:22<00:00, 2.09MB/s] 98%|█████████▊| 43.9M/44.7M [00:22<00:00, 2.20MB/s] 99%|█████████▉| 44.1M/44.7M [00:22<00:00, 2.15MB/s] 99%|█████████▉| 44.4M/44.7M [00:22<00:00, 2.07MB/s]100%|█████████▉| 44.6M/44.7M [00:23<00:00, 2.18MB/s]100%|██████████| 44.7M/44.7M [00:23<00:00, 2.03MB/s]
+Loading weights from local directory
+[SyncPolicy] chunk_size=100, n_action_steps=100
+Local LeRobot policy is ready.
+Viewports docked: [Viewport (Persp)] | [Viewport 2 (Camera)]
+[Evaluation] Evaluating episodes 1-1 across 1 parallel env(s)...
+2026-12-19T12:57:07Z [211,718ms] [Warning] [carb] Client gpu.foundation.plugin has acquired [gpu::unstable::IMemoryBudgetManagerFactory v0.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+[Evaluation] round done: 0/1 succeeded; cumulative success rate: 0.000 [0/1]
+[Evaluation] Evaluating episodes 2-2 across 1 parallel env(s)...
+[Evaluation] round done: 0/1 succeeded; cumulative success rate: 0.000 [0/2]
+[Evaluation] Final success rate: 0.000  [0/2]
+[rollout] per-episode log written to outputs/rollout/20261219-125641.jsonl; compare it with your dataset's store: uv run python scripts/store.py compare --store stores/<repo_name> --spec <your spec>.ttl --rollout-log outputs/rollout/20261219-125641.jsonl
+/home/glows/miniconda3/envs/env_isaaclab/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+END 2026-12-19 13:05:27
