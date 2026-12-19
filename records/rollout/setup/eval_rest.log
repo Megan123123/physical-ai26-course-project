@@ -1,0 +1,6 @@
+v1 ended 2026-12-19 15:12:15
+v2 exit 0 2026-12-19 16:28:26
+compare v1 exit 0
+compare v2 exit 0
+EVAL DONE 2026-12-19 16:28:40
+ALL DONE 2026-12-19 16:46:14

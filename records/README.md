@@ -14,6 +14,7 @@ Records of the two datasets we recorded on 2026-12-18 for `HCIS-ToyBlocksCollect
 | Red block cells covered | 0/9 | 9/9 |
 | Lighting cells covered | 2/9 | 9/9 |
 | Coverage specs in `my_specs/` | Not met | Met |
+| Policy success in the public evaluation, 50 rounds ([details](rollout/README.md)) | act_v1: 0/50 | act_v2: 49/50 |
 | Dataset | [meeggggggg/toyblocks_v1](https://huggingface.co/datasets/meeggggggg/toyblocks_v1) | [meeggggggg/toyblocks_v2](https://huggingface.co/datasets/meeggggggg/toyblocks_v2) |
 
 A cell counts as covered when at least 2 episodes start in it.

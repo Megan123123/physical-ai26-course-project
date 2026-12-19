@@ -3,6 +3,7 @@
 
 Only used to film episodes for the presentation. The reported success rates come from the unmodified
 scripts/rollout.py. The copy saves the two camera images the policy receives, side by side, at 30 fps.
+G04_START_EPISODE=7 starts at round 8 (episodes count from 0), which is how the failed act_v2 round was filmed.
 """
 from pathlib import Path
 
@@ -62,5 +63,8 @@ replace_once(
     "            rollout_log.write_episode(episodes_done + e, status, round_factors[e], instruction)\n",
     "            rollout_log.write_episode(episodes_done + e, status, round_factors[e], instruction)\n            film.finish(episodes_done + e, status)\n",
 )
+START = 'int(os.environ.get("G04_START_EPISODE", "0"))'
+replace_once("obs_dict, _ = reset_rollout_round(env, 0)", f"obs_dict, _ = reset_rollout_round(env, {START})")
+replace_once("success_count, episodes_done = 0, 0", f"success_count, episodes_done = 0, {START}")
 Path("scripts/rollout_video.py").write_text(text)
 print("wrote scripts/rollout_video.py")

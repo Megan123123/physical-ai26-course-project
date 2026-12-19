@@ -1,0 +1,86 @@
+Store   : stores/toyblocks_v1
+Spec    : object_pose
+Rollout : 20261219-130646  (eval/toy_blocks_collection_eval.py, seed 42)
+Runs    : 50 finished, 0 succeeded
+
+[blue_block] your area x=3.270..3.390 y=0.760..0.880, cell 0.04 x 0.04, 3x3 cells, >= 2 episodes each
+  covered: 2/9 sampled cells, 3/50 runs (6%)
+  success: 0/3 covered vs 0/47 not covered
+
+[green_block] your area x=3.390..3.510 y=0.760..0.880, cell 0.04 x 0.04, 3x3 cells, >= 2 episodes each
+  covered: 0/8 sampled cells, 0/50 runs (0%)
+  success: 0/0 covered vs 0/50 not covered
+
+[red_block] your area x=3.330..3.450 y=0.660..0.780, cell 0.04 x 0.04, 3x3 cells, >= 2 episodes each
+  covered: 0/9 sampled cells, 0/50 runs (0%)
+  success: 0/0 covered vs 0/50 not covered
+
+In distribution (covered on every axis: object_pose): 0/50 runs (0%)
+  success 0/0 in distribution vs 0/50 outside
+
+Record more episodes here (47 more at least; cells with failed rollout runs first):
+  blue_block cell (i=1, j=1) x=[3.310, 3.350] y=[0.800, 0.840] centre (3.330, 0.820): has 0, needs 2 more; 29 rollout run(s) started here, 29 failed
+  green_block cell (i=1, j=1) x=[3.430, 3.470] y=[0.800, 0.840] centre (3.450, 0.820): has 0, needs 2 more; 23 rollout run(s) started here, 23 failed
+  red_block cell (i=1, j=1) x=[3.370, 3.410] y=[0.700, 0.740] centre (3.390, 0.720): has 0, needs 2 more; 16 rollout run(s) started here, 16 failed
+  red_block cell (i=2, j=1) x=[3.410, 3.450] y=[0.700, 0.740] centre (3.430, 0.720): has 0, needs 2 more; 10 rollout run(s) started here, 10 failed
+  red_block cell (i=1, j=0) x=[3.370, 3.410] y=[0.660, 0.700] centre (3.390, 0.680): has 0, needs 2 more; 9 rollout run(s) started here, 9 failed
+  green_block cell (i=2, j=1) x=[3.470, 3.510] y=[0.800, 0.840] centre (3.490, 0.820): has 0, needs 2 more; 8 rollout run(s) started here, 8 failed
+  blue_block cell (i=1, j=0) x=[3.310, 3.350] y=[0.760, 0.800] centre (3.330, 0.780): has 0, needs 2 more; 6 rollout run(s) started here, 6 failed
+  blue_block cell (i=1, j=2) x=[3.310, 3.350] y=[0.840, 0.880] centre (3.330, 0.860): has 0, needs 2 more; 5 rollout run(s) started here, 5 failed
+  green_block cell (i=1, j=2) x=[3.430, 3.470] y=[0.840, 0.880] centre (3.450, 0.860): has 0, needs 2 more; 5 rollout run(s) started here, 5 failed
+  red_block cell (i=1, j=2) x=[3.370, 3.410] y=[0.740, 0.780] centre (3.390, 0.760): has 0, needs 2 more; 5 rollout run(s) started here, 5 failed
+  red_block cell (i=0, j=1) x=[3.330, 3.370] y=[0.700, 0.740] centre (3.350, 0.720): has 0, needs 2 more; 4 rollout run(s) started here, 4 failed
+  green_block cell (i=0, j=0) x=[3.390, 3.430] y=[0.760, 0.800] centre (3.410, 0.780): has 0, needs 2 more; 3 rollout run(s) started here, 3 failed
+  green_block cell (i=0, j=1) x=[3.390, 3.430] y=[0.800, 0.840] centre (3.410, 0.820): has 0, needs 2 more; 3 rollout run(s) started here, 3 failed
+  green_block cell (i=0, j=2) x=[3.390, 3.430] y=[0.840, 0.880] centre (3.410, 0.860): has 0, needs 2 more; 3 rollout run(s) started here, 3 failed
+          ... and 11 more hint lines (all of them are in findings/*.ttl in the store)
+WARNING   'blue_block': 7 of 9 sampled cell(s) are not covered by the dataset (47 run(s), 47 failed)  [blue_block/cell/(0, 0), blue_block/cell/(1, 0), blue_block/cell/(0, 1) (+4 more)]
+WARNING   'green_block': 8 of 8 sampled cell(s) are not covered by the dataset (50 run(s), 50 failed)  [green_block/cell/(0, 0), green_block/cell/(1, 0), green_block/cell/(0, 1) (+5 more)]
+WARNING   'red_block': 9 of 9 sampled cell(s) are not covered by the dataset (50 run(s), 50 failed)  [red_block/cell/(0, 0), red_block/cell/(1, 0), red_block/cell/(2, 0) (+6 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+Store   : stores/toyblocks_v1
+Spec    : image_augmentation
+Rollout : 20261219-130646  (eval/toy_blocks_collection_eval.py, seed 42)
+Runs    : 50 finished, 0 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 2 episodes each
+  covered: 10/50 runs (20%)
+  success: 0/10 covered vs 0/40 not covered
+
+In distribution (covered on every axis: image_augmentation): 10/50 runs (20%)
+  success 0/10 in distribution vs 0/40 outside
+
+Lighting: where to record more episodes:
+  rect_light: record more episodes with intensity 4333.33..6166.67 and 3000..4166.67 K (has 0, needs 2; 12 run(s), 12 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 3000..4166.67 K (has 0, needs 2; 6 run(s), 6 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 4166.67..5333.33 K (has 0, needs 2; 6 run(s), 6 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 3000..4166.67 K (has 0, needs 2; 5 run(s), 5 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 4166.67..5333.33 K (has 0, needs 2; 5 run(s), 5 failed)
+  rect_light: record more episodes with intensity 6166.67..8000 and 5333.33..6500 K (has 0, needs 2; 4 run(s), 4 failed)
+  rect_light: record more episodes with intensity 2500..4333.33 and 5333.33..6500 K (has 0, needs 2; 2 run(s), 2 failed)
+
+WARNING   'rect_light': 40 run(s) started with lighting the dataset does not cover (40 failed)  [rect_light/cell/(1, 0), rect_light/cell/(0, 1), rect_light/cell/(0, 0) (+4 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : 20261219-130646
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 0/50 runs (0%)
+  success 0/0 in distribution vs 0/50 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/toyblocks_v1/findings/
+Figures written to stores/toyblocks_v1/figures/compare/ (4):
+  stores/toyblocks_v1/figures/compare/object_pose__20261219-130646__blue_block.png
+  stores/toyblocks_v1/figures/compare/object_pose__20261219-130646__green_block.png
+  stores/toyblocks_v1/figures/compare/object_pose__20261219-130646__red_block.png
+  stores/toyblocks_v1/figures/compare/image_augmentation__20261219-130646__rect_light.png
