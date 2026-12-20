@@ -1,15 +1,25 @@
 # Reproduce: G04, Toy Blocks Collection
 
-Task: `HCIS-ToyBlocksCollection-SingleArm-v0`. Policy: ACT, trained twice with the same settings on two versions of our dataset.
+Group: G04 (the members are listed in report.pdf).
+
+Task: `HCIS-ToyBlocksCollection-SingleArm-v0`. Policy: ACT (`--policy.type=act`), trained twice with the same settings on two versions of our dataset. Our best checkpoint is act_v2.
 
 ## Links
 
-- Code: https://github.com/Megan123123/physical-ai26-course-project
+- Code: https://github.com/Megan123123/physical-ai26-course-project (evaluation was run at commit `948f406e09ffd0ef40005ce9f79333b013a092b6`)
 - Dataset v1: https://huggingface.co/datasets/meeggggggg/toyblocks_v1 (tag `v1`, commit `23e81c75015766b2ebaedd17303d4eb164015c54`)
 - Dataset v2: https://huggingface.co/datasets/meeggggggg/toyblocks_v2 (tag `v2`, commit `9d03902942fc67d2bb0e33409b5d404b8f3812d8`)
 - Checkpoint v1: https://huggingface.co/sunnyrch/act_v1 (commit `33bbf31a90ef118404e576103b84bd43a627637c`)
 - Checkpoint v2: https://huggingface.co/sunnyrch/act_v2 (commit `7febf99f9846d6f9b7c03b77460dfb1eefb7c5a7`)
 - Records of every step: [records/](records/README.md)
+
+## Files we changed or added
+
+- `packages/simulator/src/simulator/tasks/toy_blocks_collection/toy_blocks_collection_env_cfg.py`: wider block positions and lighting for recording toyblocks_v2 (commit `1643fda61a16e15b8c986329810483bf88c72635`).
+- `my_specs/object_pose.ttl` and `my_specs/image_augmentation.ttl`: our data specifications.
+- `my_eval/`: harder copies of the public evaluation file for an extra test of our own.
+
+The state machine, the policy architecture, `scripts/rollout.py` and the files in `eval/` are unchanged.
 
 ## Machines
 
@@ -110,7 +120,7 @@ for V in v1 v2; do
     --policy_type=lerobot-act \
     --policy_checkpoint_path=checkpoints/act_$V \
     --device=cuda --enable_cameras --headless \
-    --eval_rounds=50 --seed=42
+    --eval_rounds=50 --seed=42 --num_envs=1
 done
 ```
 
@@ -119,7 +129,7 @@ done
 | act_v1 | 0% (0 of 50) | about 2 hours |
 | act_v2 | 98% (49 of 50) | about 1 hour 20 minutes |
 
-Run one evaluation at a time. Two simulators on the same GPU were much slower in our test.
+`--num_envs=1` is the default and was used for both results. Run one evaluation at a time. Two simulators on the same GPU were much slower in our test.
 
 Compare each rollout with the training data, in the general environment:
 
