@@ -34,3 +34,7 @@ The two files `toy_blocks_6cm_eval.py` and `toy_blocks_10cm_eval.py` are copies 
 5. **Last day to decide: the evening of 2026-12-23.** After that the model does not change. The report and the video are 100% of the grade, so they are not delayed for these tests.
 
 If the setting changes, only `n_action_steps` in `config.json` of the checkpoint changes (no new training). The changed checkpoint must be uploaded to Hugging Face as a new revision before the deadline, and `reproduce.md` must name that revision.
+
+## Results (2026-12-20)
+
+All five tests were run as planned. Results, findings and the decisions under rules 1 and 2 are in [`records/stress/`](../records/stress/README.md): we keep 100 actions per camera look, and we make a third version.

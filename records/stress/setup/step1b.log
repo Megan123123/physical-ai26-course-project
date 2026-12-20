@@ -1,0 +1,11 @@
+START 2026-12-20 05:27:45
+Cloning into '/home/glows/physical-ai26-course-project/dependencies/IsaacLab'...
+From https://github.com/isaac-sim/IsaacLab
+ * branch            4df6560e187f2cc66685b41b21b259f4485d0c22 -> FETCH_HEAD
+Submodule path 'dependencies/IsaacLab': checked out '4df6560e187f2cc66685b41b21b259f4485d0c22'
+submodule exit 0
+SUBMODULE 2026-12-20 05:27:57
+error: remote origin already exists.
+leisaac exit 3
+LEISAAC 2026-12-20 05:27:57
+STEP1B DONE

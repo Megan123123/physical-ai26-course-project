@@ -1,0 +1,9 @@
+Simulator environment active: Python 3.11.16, /home/glows/physical-ai26-course-project/.venv-sim/bin/python
+START 2026-12-20 05:42:00
+6cm_h100: [Evaluation] Final success rate: 0.760  [38/50] 2026-12-20 07:09:36
+6cm_h25: [Evaluation] Final success rate: 0.320  [16/50] 2026-12-20 09:15:09
+10cm_h100: [Evaluation] Final success rate: 0.200  [10/50] 2026-12-20 11:20:38
+10cm_h25: [Evaluation] Final success rate: 0.080  [4/50] 2026-12-20 13:18:36
+public_h25: [Evaluation] Final success rate: 0.280  [14/50] 2026-12-20 15:34:09
+STRESS DONE
+END 2026-12-20 15:34:09

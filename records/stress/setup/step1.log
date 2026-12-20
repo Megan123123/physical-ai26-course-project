@@ -1,0 +1,31 @@
++ export PATH=/home/glows/.local/bin:/home/glows/miniconda3/envs/env_isaaclab/bin:/home/glows/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:/sbin:/run/current-system/sw/bin:/snap/bin
++ PATH=/home/glows/.local/bin:/home/glows/miniconda3/envs/env_isaaclab/bin:/home/glows/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:/sbin:/run/current-system/sw/bin:/snap/bin
++ date '+START %F %T'
+START 2026-12-20 05:24:44
++ command -v uv
++ curl -LsSf https://astral.sh/uv/install.sh
++ sh
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/glows/.local/bin
+  uv
+  uvx
+everything's installed!
++ date '+UV %F %T'
+UV 2026-12-20 05:24:46
++ '[' -d physical-ai26-course-project/.git ']'
++ git clone https://github.com/Megan123123/physical-ai26-course-project
+Cloning into 'physical-ai26-course-project'...
++ cd physical-ai26-course-project
++ git log -1 '--format=%H %s'
+11955849c83557a49b14184ef2b9e3fa84f05055 reproduce.md: training command matches the recorded runs exactly
++ date '+CLONE %F %T'
+CLONE 2026-12-20 05:24:48
++ git submodule update --init --recursive
+Submodule 'dependencies/IsaacLab' (https://github.com/isaac-sim/IsaacLab.git) registered for path 'dependencies/IsaacLab'
+Cloning into '/home/glows/physical-ai26-course-project/dependencies/IsaacLab'...
+Submodule path 'dependencies/IsaacLab': checked out '4df6560e187f2cc66685b41b21b259f4485d0c22'
++ date '+SUBMODULE %F %T'
+SUBMODULE 2026-12-20 05:27:40
++ cp records/setup/g04_host.sh records/setup/install_sim_noflash.sh records/setup/merge.py records/setup/merge.sh records/setup/record_v2.sh records/setup/requirements-sim-noflash.txt records/setup/run_v1.sh records/setup/setup_gen.sh records/setup/setup_sim.log records/setup/setup_sim.sh records/setup/setup_tools.log records/setup/setup_tools.sh records/setup/venv-sim-freeze.txt records/setup/worker_v2.sh records/rollout/setup/eval_all.sh records/rollout/setup/eval_rest.log records/rollout/setup/eval_rest.sh records/rollout/setup/fast_wheels.py records/rollout/setup/install_fast.log records/rollout/setup/install_fast.sh records/rollout/setup/make_video_rollout.py records/rollout/setup/rollout_run.sh records/rollout/setup/rollout_setup.sh records/rollout/setup/rollout_video_run.sh records/rollout/setup/venv-rollout-freeze.txt records/rollout/setup/wheels-hashed.txt /home/glows/g04/
++ git clone https://github.com/LightwheelAI/leisaac.git /home/glows/g04/leisaac
+Cloning into '/home/glows/g04/leisaac'...
