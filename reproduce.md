@@ -26,7 +26,7 @@ The state machine, the policy architecture, `scripts/rollout.py` and the files i
 | Step | Machine | GPU |
 |---|---|---|
 | Recording and verification | GlowsAI virtual machine, Ubuntu 24.04, NVIDIA driver 580.126.09 | L40S |
-| Training | Windows 11 with WSL2, Ubuntu 24.04.3 | RTX 4080 SUPER, 16 GB |
+| Training | Windows 11 with WSL2, Ubuntu 24.04.3, Python 3.11.18, PyTorch 2.7.0+cu126, LeRobot 0.4.4 | RTX 4080 SUPER, 16 GB |
 | Evaluation | GlowsAI virtual machine, Ubuntu 24.04, NVIDIA driver 580.126.09 | L40S |
 
 Simulator: Isaac Sim 5.1.0 and Isaac Lab 2.3.2, installed on the host.
@@ -98,13 +98,15 @@ for V in v1 v2; do
     --policy.type=act --policy.device=cuda \
     --policy.chunk_size=100 --policy.n_action_steps=100 \
     --batch_size=8 --num_workers=4 \
+    --steps=100000 --save_freq=20000 \
     --output_dir=outputs/train/act_$V --job_name=act_$V \
     --wandb.enable=true \
+    --policy.push_to_hub=true --policy.private=false \
     --policy.repo_id=${HF_USER}/act_$V
 done
 ```
 
-All other settings are the defaults of LeRobot 0.4.4: 100,000 steps, AdamW with learning rate 1e-5, and seed 1000. The full settings of each run are in `train_config.json` next to the checkpoint. The two files differ only in the dataset, the names and the run ID.
+This is the command of our two runs (`${HF_USER}` was `sunnyrch`). All other settings are the defaults of LeRobot 0.4.4: AdamW with learning rate 1e-5, and seed 1000. Each run took about 3 hours 15 minutes and used at most 6.6 GB of GPU memory. The full settings of each run are in `train_config.json` next to the checkpoint. The two files differ only in the dataset, the names and the run ID.
 
 ## 5. Evaluate
 
