@@ -34,6 +34,10 @@
 
 On a GlowsAI L40S virtual machine (same image as before), 4 recordings at the same time, 3 chunks of 17 attempts each (`setup/worker_v3.sh`, `setup/record_v3.sh`), 2026-12-21 13:35 to 16:41 Taipei time. Parts were merged with `records/setup/merge.py` in this order: `toyblocks_v2`, then w1c1 to w2c3 (part A), then w3c1 to w4c3 (part B). So episodes 0 to 141 are `toyblocks_v2`, 142 to 201 part A, 202 to 260 part B.
 
+## Machine and backup
+
+GlowsAI L40S instance `G04-record-v3`, rented 2026-12-21 13:14, released the same day after the backup (3.33 credits). The 12 recorded parts (119 episodes, 288,575 frames, 2.0 GB as tar files) were copied off the machine and checked against their SHA-256 sums. The merged dataset can be rebuilt from these parts and `toyblocks_v2` (Hugging Face commit `9d03902942fc67d2bb0e33409b5d404b8f3812d8`) with `records/setup/merge.py`. The upload to Hugging Face needs a login by the dataset owner and is planned for 2026-12-22.
+
 ## Files
 
 - `dataset.ttl`, `findings/`, `figures/`, `specs/`: the store made by `scripts/store.py ingest` and `verify`.
