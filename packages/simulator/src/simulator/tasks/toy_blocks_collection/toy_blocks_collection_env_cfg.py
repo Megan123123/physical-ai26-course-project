@@ -214,22 +214,22 @@ class ToyBlocksCollectionEnvCfg(SingleArmFrankaTaskEnvCfg):
             self,
             random_options=[
                 # Resample when two blocks land closer than 8 cm (they would overlap).
-                # toyblocks_v3 part A: the green block starts on the far side (+y), where act_v2 failed.
+                # toyblocks_v3 part B: all blocks within 9 cm, wider than toyblocks_v2 (6 cm).
                 randomize_objects_apart(
                     pose_ranges={
                         "green_block": {
-                            "x": (-0.07, 0.07),
-                            "y": (0.025, 0.085),
+                            "x": (-0.09, 0.09),
+                            "y": (-0.09, 0.09),
                             "z": (0.0, 0.0),
                         },
                         "blue_block": {
-                            "x": (-0.07, 0.07),
-                            "y": (-0.07, 0.07),
+                            "x": (-0.09, 0.09),
+                            "y": (-0.09, 0.09),
                             "z": (0.0, 0.0),
                         },
                         "red_block": {
-                            "x": (-0.07, 0.07),
-                            "y": (-0.07, 0.07),
+                            "x": (-0.09, 0.09),
+                            "y": (-0.09, 0.09),
                             "z": (0.0, 0.0),
                         },
                     },
