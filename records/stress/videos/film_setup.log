@@ -1,0 +1,22 @@
+START 2026-12-21 04:46:02
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/glows/.local/bin
+  uv
+  uvx
+everything's installed!
+32e561ed04afdb5a5fa38da6aa32a1c1789ad15a Stress test of act_v2: results, per-round logs and decisions
+Submodule 'dependencies/IsaacLab' (https://github.com/isaac-sim/IsaacLab.git) registered for path 'dependencies/IsaacLab'
+Cloning into '/home/glows/physical-ai26-course-project/dependencies/IsaacLab'...
+From https://github.com/isaac-sim/IsaacLab
+ * branch            4df6560e187f2cc66685b41b21b259f4485d0c22 -> FETCH_HEAD
+Submodule path 'dependencies/IsaacLab': checked out '4df6560e187f2cc66685b41b21b259f4485d0c22'
+submodule exit 0
+leisaac 24d3bcd3f1e4585740fc79921782c41617237812
+leisaac @ file:///home/glows/g04/leisaac/source/leisaac
+STEP1 2026-12-21 04:47:04
+ffmpeg exit 0
+tools exit 0
+ckpt exit 0
+STEP2 2026-12-21 04:48:06
+install exit 0
+ALL DONE 2026-12-21 04:53:33
