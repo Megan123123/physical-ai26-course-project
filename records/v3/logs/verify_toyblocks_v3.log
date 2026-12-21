@@ -1,0 +1,52 @@
+episodes 261 | frames 632925 | fps 60
+lighting.rect_light | 2540.850 to 7993.366 | 3007.694 to 6488.972
+object_position.blue_block | 3.240 to 3.417 | 0.730 to 0.906
+object_position.green_block | 3.368 to 3.540 | 0.732 to 0.910
+object_position.red_block | 3.301 to 3.478 | 0.653 to 0.808
+29
+4.2G	datasets/meeggggggg/toyblocks_v3
+check exit 0
+Wrote stores/toyblocks_v3/dataset.ttl: 261 episode(s), objects blue_block, green_block, red_block
+Next: verify --store stores/toyblocks_v3 --spec <your spec>.ttl (one --spec per axis; copies of specs/<task>/*.ttl, filled in)
+Store   : stores/toyblocks_v3
+Spec    : object_pose  (/home/glows/physical-ai26-course-project/my_specs/object_pose.ttl)
+Episodes: 261
+
+[blue_block] x=3.270..3.390  y=0.760..0.880  covered 9/9 cells (>= 2 each)
+
+[green_block] x=3.390..3.510  y=0.760..0.880  covered 9/9 cells (>= 2 each)
+
+[red_block] x=3.330..3.450  y=0.660..0.780  covered 9/9 cells (>= 2 each)
+
+WARNING   Episode 142: initial position of 'blue_block' at (3.321234, 0.881998) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 142: initial position of 'green_block' at (3.419199, 0.895322) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 142: initial position of 'red_block' at (3.456733, 0.684542) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 144: initial position of 'green_block' at (3.482096, 0.899903) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 145: initial position of 'red_block' at (3.326274, 0.686117) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 146: initial position of 'green_block' at (3.483151, 0.883495) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 147: initial position of 'green_block' at (3.470006, 0.900086) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 147: initial position of 'red_block' at (3.406309, 0.785763) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 148: initial position of 'green_block' at (3.518628, 0.894701) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+WARNING   Episode 149: initial position of 'blue_block' at (3.375582, 0.883072) is outside the required area; it does not count toward coverage  [toyblocks_v3]
+          ... and 159 more WARNING lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec met
+
+================================================================================
+
+Store   : stores/toyblocks_v3
+Spec    : image_augmentation  (/home/glows/physical-ai26-course-project/my_specs/image_augmentation.ttl)
+Episodes: 261
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 9/9 cells (>= 2 each)
+
+
+RESULT: coverage spec met
+
+Findings written to stores/toyblocks_v3/findings/
+Figures written to stores/toyblocks_v3/figures/ (4):
+  stores/toyblocks_v3/figures/object_pose__blue_block.png
+  stores/toyblocks_v3/figures/object_pose__green_block.png
+  stores/toyblocks_v3/figures/object_pose__red_block.png
+  stores/toyblocks_v3/figures/image_augmentation__rect_light.png
+verify exit 0

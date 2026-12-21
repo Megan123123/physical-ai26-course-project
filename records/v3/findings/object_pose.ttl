@@ -1,0 +1,1246 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/0> cp:episodeCount "33"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/1> cp:episodeCount "24"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/2> cp:episodeCount "11"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/3> cp:episodeCount "25"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/4> cp:episodeCount "26"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/5> cp:episodeCount "13"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/6> cp:episodeCount "28"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/7> cp:episodeCount "27"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/blue_block_grid/cell/8> cp:episodeCount "21"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/0> cp:episodeCount "4"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/1> cp:episodeCount "17"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/2> cp:episodeCount "25"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/3> cp:episodeCount "15"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/4> cp:episodeCount "25"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/5> cp:episodeCount "11"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/6> cp:episodeCount "30"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/7> cp:episodeCount "39"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/green_block_grid/cell/8> cp:episodeCount "29"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/0> cp:episodeCount "27"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/1> cp:episodeCount "29"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/2> cp:episodeCount "27"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/3> cp:episodeCount "26"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/4> cp:episodeCount "18"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/5> cp:episodeCount "29"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/6> cp:episodeCount "16"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/7> cp:episodeCount "21"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/red_block_grid/cell/8> cp:episodeCount "18"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification> a cp:Verification ;
+    cp:hasFinding <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/0>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/1>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/10>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/100>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/101>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/102>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/103>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/104>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/105>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/106>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/107>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/108>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/109>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/11>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/110>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/111>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/112>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/113>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/114>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/115>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/116>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/117>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/118>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/119>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/12>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/120>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/121>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/122>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/123>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/124>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/125>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/126>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/127>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/128>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/129>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/13>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/130>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/131>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/132>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/133>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/134>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/135>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/136>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/137>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/138>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/139>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/14>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/140>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/141>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/142>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/143>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/144>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/145>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/146>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/147>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/148>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/149>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/15>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/150>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/151>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/152>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/153>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/154>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/155>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/156>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/157>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/158>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/159>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/16>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/160>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/161>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/162>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/163>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/164>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/165>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/166>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/167>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/168>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/17>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/18>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/19>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/2>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/20>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/21>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/22>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/23>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/24>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/25>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/26>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/27>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/28>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/29>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/3>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/30>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/31>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/32>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/33>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/34>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/35>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/36>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/37>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/38>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/39>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/4>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/40>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/41>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/42>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/43>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/44>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/45>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/46>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/47>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/48>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/49>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/5>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/50>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/51>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/52>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/53>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/54>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/55>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/56>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/57>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/58>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/59>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/6>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/60>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/61>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/62>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/63>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/64>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/65>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/66>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/67>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/68>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/69>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/7>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/70>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/71>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/72>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/73>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/74>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/75>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/76>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/77>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/78>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/79>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/8>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/80>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/81>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/82>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/83>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/84>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/85>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/86>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/87>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/88>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/89>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/9>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/90>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/91>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/92>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/93>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/94>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/95>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/96>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/97>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/98>,
+        <http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/99> ;
+    cp:ofSpec <http://taica.course/cp/data/toyblocks_v3/spec/object_pose> ;
+    cp:onDataset <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:passed true ;
+    cp:verifiedAt "2026-12-21T08:52:00+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/0> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 142: initial position of 'blue_block' at (3.321234, 0.881998) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/1> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 142: initial position of 'green_block' at (3.419199, 0.895322) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/10> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 149: initial position of 'green_block' at (3.456009, 0.901164) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/100> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 221: initial position of 'green_block' at (3.378608, 0.789007) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/101> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 222: initial position of 'red_block' at (3.31239, 0.78085) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/102> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 223: initial position of 'blue_block' at (3.256499, 0.737042) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/103> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 223: initial position of 'red_block' at (3.344371, 0.808371) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/104> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 224: initial position of 'blue_block' at (3.267109, 0.895287) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/105> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 225: initial position of 'blue_block' at (3.261757, 0.786445) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/106> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 225: initial position of 'green_block' at (3.515568, 0.856148) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/107> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 226: initial position of 'blue_block' at (3.39223, 0.84997) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/108> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 227: initial position of 'blue_block' at (3.24483, 0.846013) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/109> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 227: initial position of 'green_block' at (3.389844, 0.736505) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/11> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 150: initial position of 'green_block' at (3.49294, 0.901791) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/110> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 227: initial position of 'red_block' at (3.311133, 0.76865) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/111> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 228: initial position of 'blue_block' at (3.404797, 0.746671) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/112> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 228: initial position of 'green_block' at (3.39849, 0.890265) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/113> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 228: initial position of 'red_block' at (3.471777, 0.67567) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/114> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 229: initial position of 'blue_block' at (3.316313, 0.889891) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/115> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 229: initial position of 'green_block' at (3.528566, 0.844297) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/116> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 230: initial position of 'blue_block' at (3.246105, 0.882876) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/117> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 230: initial position of 'red_block' at (3.47188, 0.6796) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/118> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 231: initial position of 'red_block' at (3.329085, 0.769035) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/119> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 232: initial position of 'blue_block' at (3.412377, 0.864516) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/12> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 150: initial position of 'red_block' at (3.450629, 0.665108) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/120> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 232: initial position of 'green_block' at (3.388457, 0.77166) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/121> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 232: initial position of 'red_block' at (3.312254, 0.802856) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/122> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 233: initial position of 'red_block' at (3.477017, 0.781324) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/123> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 234: initial position of 'green_block' at (3.388515, 0.890655) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/124> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 234: initial position of 'red_block' at (3.301611, 0.68911) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/125> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 235: initial position of 'blue_block' at (3.385224, 0.881061) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/126> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 235: initial position of 'green_block' at (3.528097, 0.897911) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/127> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 235: initial position of 'red_block' at (3.459218, 0.793507) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/128> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 237: initial position of 'blue_block' at (3.277183, 0.74421) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/129> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 238: initial position of 'green_block' at (3.433007, 0.748486) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/13> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 151: initial position of 'green_block' at (3.439306, 0.893086) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/130> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 238: initial position of 'red_block' at (3.305663, 0.737958) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/131> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 239: initial position of 'blue_block' at (3.395669, 0.745926) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/132> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 239: initial position of 'red_block' at (3.301011, 0.795042) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/133> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 240: initial position of 'blue_block' at (3.400758, 0.902683) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/134> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 240: initial position of 'green_block' at (3.384093, 0.740964) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/135> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 240: initial position of 'red_block' at (3.474908, 0.687691) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/136> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 241: initial position of 'blue_block' at (3.264973, 0.89112) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/137> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 243: initial position of 'blue_block' at (3.414426, 0.736211) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/138> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 243: initial position of 'red_block' at (3.310272, 0.700779) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/139> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 244: initial position of 'green_block' at (3.510285, 0.870169) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/14> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 151: initial position of 'red_block' at (3.32846, 0.73277) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/140> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 244: initial position of 'red_block' at (3.458951, 0.752607) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/141> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 245: initial position of 'blue_block' at (3.255633, 0.739807) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/142> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 245: initial position of 'green_block' at (3.516947, 0.862301) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/143> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 246: initial position of 'blue_block' at (3.259787, 0.75691) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/144> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 246: initial position of 'green_block' at (3.374773, 0.895674) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/145> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 246: initial position of 'red_block' at (3.468804, 0.746112) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/146> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 248: initial position of 'blue_block' at (3.262283, 0.872806) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/147> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 248: initial position of 'red_block' at (3.310025, 0.723444) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/148> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 249: initial position of 'blue_block' at (3.344701, 0.880648) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/149> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 249: initial position of 'green_block' at (3.521909, 0.882973) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/15> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 152: initial position of 'green_block' at (3.504329, 0.882123) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/150> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 249: initial position of 'red_block' at (3.429777, 0.792379) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/151> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 250: initial position of 'green_block' at (3.526618, 0.875824) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/152> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 252: initial position of 'blue_block' at (3.278304, 0.751402) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/153> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 252: initial position of 'green_block' at (3.44151, 0.900174) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/154> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 252: initial position of 'red_block' at (3.462064, 0.797419) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/155> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 253: initial position of 'blue_block' at (3.349303, 0.882572) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/156> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 253: initial position of 'green_block' at (3.400892, 0.740549) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/157> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 253: initial position of 'red_block' at (3.416472, 0.658289) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/158> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 254: initial position of 'green_block' at (3.484418, 0.903589) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/159> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 254: initial position of 'red_block' at (3.475137, 0.677022) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/16> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 153: initial position of 'green_block' at (3.512197, 0.861461) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/160> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 255: initial position of 'green_block' at (3.53853, 0.867121) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/161> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 256: initial position of 'blue_block' at (3.24088, 0.83517) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/162> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 256: initial position of 'green_block' at (3.482662, 0.731809) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/163> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 257: initial position of 'blue_block' at (3.407418, 0.869017) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/164> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 258: initial position of 'green_block' at (3.530011, 0.858078) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/165> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 258: initial position of 'red_block' at (3.47845, 0.789326) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/166> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 259: initial position of 'blue_block' at (3.396464, 0.866288) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/167> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 259: initial position of 'green_block' at (3.531239, 0.896762) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/168> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 260: initial position of 'blue_block' at (3.393142, 0.83515) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/17> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 153: initial position of 'red_block' at (3.451549, 0.653955) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/18> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 154: initial position of 'blue_block' at (3.270914, 0.880186) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/19> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 155: initial position of 'blue_block' at (3.263063, 0.836127) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/2> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 142: initial position of 'red_block' at (3.456733, 0.684542) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/20> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 155: initial position of 'green_block' at (3.411431, 0.882415) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/21> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 158: initial position of 'green_block' at (3.457243, 0.904681) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/22> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 158: initial position of 'red_block' at (3.454249, 0.717603) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/23> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 159: initial position of 'green_block' at (3.510427, 0.889653) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/24> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 160: initial position of 'blue_block' at (3.260078, 0.862402) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/25> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 162: initial position of 'red_block' at (3.323455, 0.708742) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/26> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 163: initial position of 'green_block' at (3.51479, 0.857736) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/27> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 163: initial position of 'red_block' at (3.456763, 0.662151) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/28> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 164: initial position of 'blue_block' at (3.268667, 0.850408) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/29> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 165: initial position of 'green_block' at (3.399433, 0.904067) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/3> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 144: initial position of 'green_block' at (3.482096, 0.899903) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/30> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 166: initial position of 'red_block' at (3.328518, 0.69496) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/31> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 167: initial position of 'green_block' at (3.511075, 0.8955) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/32> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 168: initial position of 'green_block' at (3.400172, 0.902276) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/33> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 170: initial position of 'blue_block' at (3.26222, 0.776047) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/34> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 172: initial position of 'green_block' at (3.382562, 0.868705) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/35> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 174: initial position of 'green_block' at (3.471709, 0.882579) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/36> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 175: initial position of 'green_block' at (3.409327, 0.899598) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/37> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 177: initial position of 'green_block' at (3.382, 0.885692) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/38> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 177: initial position of 'red_block' at (3.453612, 0.740275) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/39> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 179: initial position of 'blue_block' at (3.399893, 0.773895) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/4> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 145: initial position of 'red_block' at (3.326274, 0.686117) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/40> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 180: initial position of 'green_block' at (3.399064, 0.896904) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/41> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 183: initial position of 'blue_block' at (3.343046, 0.886543) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/42> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 183: initial position of 'green_block' at (3.517159, 0.897136) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/43> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 183: initial position of 'red_block' at (3.321543, 0.695476) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/44> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 185: initial position of 'red_block' at (3.424645, 0.65636) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/45> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 187: initial position of 'green_block' at (3.503228, 0.895744) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/46> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 188: initial position of 'green_block' at (3.469723, 0.896051) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/47> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 188: initial position of 'red_block' at (3.432593, 0.653889) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/48> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 189: initial position of 'blue_block' at (3.268585, 0.860989) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/49> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 189: initial position of 'green_block' at (3.479894, 0.904072) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/5> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 146: initial position of 'green_block' at (3.483151, 0.883495) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/50> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 189: initial position of 'red_block' at (3.326492, 0.72897) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/51> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 190: initial position of 'blue_block' at (3.277775, 0.880488) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/52> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 190: initial position of 'red_block' at (3.326515, 0.736728) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/53> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 191: initial position of 'green_block' at (3.493743, 0.884498) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/54> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 192: initial position of 'blue_block' at (3.394636, 0.857792) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/55> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 193: initial position of 'blue_block' at (3.391033, 0.868125) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/56> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 193: initial position of 'green_block' at (3.496948, 0.898755) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/57> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 197: initial position of 'green_block' at (3.514556, 0.892665) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/58> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 199: initial position of 'blue_block' at (3.354486, 0.885113) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/59> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 200: initial position of 'green_block' at (3.4008, 0.897427) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/6> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 147: initial position of 'green_block' at (3.470006, 0.900086) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/60> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 200: initial position of 'red_block' at (3.451387, 0.760493) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/61> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 201: initial position of 'green_block' at (3.515847, 0.892929) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/62> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 201: initial position of 'red_block' at (3.439037, 0.652693) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/63> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 202: initial position of 'blue_block' at (3.240101, 0.775472) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/64> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 203: initial position of 'blue_block' at (3.244175, 0.825584) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/65> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 203: initial position of 'green_block' at (3.537, 0.750061) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/66> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 204: initial position of 'blue_block' at (3.40366, 0.769066) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/67> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 204: initial position of 'green_block' at (3.528402, 0.782891) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/68> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 206: initial position of 'green_block' at (3.517099, 0.857064) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/69> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 206: initial position of 'red_block' at (3.3964, 0.782931) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/7> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 147: initial position of 'red_block' at (3.406309, 0.785763) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/70> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 207: initial position of 'blue_block' at (3.390147, 0.799966) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/71> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 207: initial position of 'red_block' at (3.456486, 0.669252) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/72> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 208: initial position of 'green_block' at (3.527683, 0.789825) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/73> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 209: initial position of 'blue_block' at (3.246904, 0.730457) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/74> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 209: initial position of 'green_block' at (3.407808, 0.892215) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/75> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 209: initial position of 'red_block' at (3.432173, 0.780506) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/76> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 210: initial position of 'blue_block' at (3.416717, 0.89586) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/77> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 210: initial position of 'green_block' at (3.538917, 0.792871) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/78> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 210: initial position of 'red_block' at (3.313909, 0.739891) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/79> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 211: initial position of 'blue_block' at (3.312617, 0.891351) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/8> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 148: initial position of 'green_block' at (3.518628, 0.894701) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/80> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 211: initial position of 'green_block' at (3.411043, 0.755634) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/81> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 212: initial position of 'blue_block' at (3.344915, 0.906354) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/82> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 212: initial position of 'red_block' at (3.32508, 0.724687) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/83> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 213: initial position of 'green_block' at (3.368294, 0.853807) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/84> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 213: initial position of 'red_block' at (3.465713, 0.690842) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/85> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 214: initial position of 'blue_block' at (3.253335, 0.880531) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/86> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 214: initial position of 'green_block' at (3.388612, 0.860666) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/87> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 214: initial position of 'red_block' at (3.304958, 0.747434) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/88> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 215: initial position of 'green_block' at (3.416584, 0.90988) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/89> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 216: initial position of 'blue_block' at (3.333452, 0.753722) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/9> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 149: initial position of 'blue_block' at (3.375582, 0.883072) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/90> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 216: initial position of 'red_block' at (3.418047, 0.658237) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/91> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 217: initial position of 'green_block' at (3.539773, 0.751381) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/92> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 218: initial position of 'blue_block' at (3.244685, 0.859592) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/93> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 218: initial position of 'green_block' at (3.527452, 0.905789) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/94> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 219: initial position of 'blue_block' at (3.264944, 0.874974) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/95> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 219: initial position of 'red_block' at (3.454725, 0.693328) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/96> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 220: initial position of 'blue_block' at (3.411442, 0.831087) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/97> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 220: initial position of 'green_block' at (3.525562, 0.808764) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/98> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 220: initial position of 'red_block' at (3.316111, 0.797016) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/toyblocks_v3/spec/object_pose/verification/finding/99> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/toyblocks_v3> ;
+    cp:message "Episode 221: initial position of 'blue_block' at (3.400344, 0.893555) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
