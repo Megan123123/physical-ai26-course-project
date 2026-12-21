@@ -34,6 +34,8 @@ A cell counts as covered when at least 2 episodes start in it.
 - `test/`: logs of the short test recordings made before each version.
 - `setup/`: scripts and package versions of the recording machine.
 - [`rollout/`](rollout/README.md): evaluation of the policies trained on the two datasets.
+- [`stress/`](stress/README.md): harder tests of act_v2 (wider block ranges), 2026-12-20 and 21.
+- [`v3/`](v3/README.md): toyblocks_v3 = toyblocks_v2 plus 119 episodes recorded on 2026-12-21 for the weakness found in the stress test. Not uploaded yet; no model trained on it yet.
 
 ## Recording machine
 
@@ -48,3 +50,4 @@ Each run used `--num_demos 17 --num_envs 1`.
 
 - toyblocks_v1: 101, 102, 103
 - toyblocks_v2: 311, 312, 313, 321, 322, 323, 331, 332, 333, 341, 342, 343
+- toyblocks_v3, new parts: 511, 512, 513, 521, 522, 523 (part A), 531, 532, 533, 541, 542, 543 (part B)
