@@ -36,7 +36,9 @@ On a GlowsAI L40S virtual machine (same image as before), 4 recordings at the sa
 
 ## Machine and backup
 
-GlowsAI L40S instance `G04-record-v3`, rented 2026-12-21 13:14, released the same day after the backup (3.33 credits). The 12 recorded parts (119 episodes, 288,575 frames, 2.0 GB as tar files) were copied off the machine and checked against their SHA-256 sums. The merged dataset can be rebuilt from these parts and `toyblocks_v2` (Hugging Face commit `9d03902942fc67d2bb0e33409b5d404b8f3812d8`) with `records/setup/merge.py`. The upload to Hugging Face needs a login by the dataset owner and is planned for 2026-12-22.
+GlowsAI L40S instance `G04-record-v3`, rented 2026-12-21 13:14, released the same day after the backup (3.33 credits). The 12 recorded parts (119 episodes, 288,575 frames, 2.0 GB as tar files) were copied off the machine and checked against their SHA-256 sums. The merged dataset can be rebuilt from these parts and `toyblocks_v2` (Hugging Face commit `9d03902942fc67d2bb0e33409b5d404b8f3812d8`) with `records/setup/merge.py`. The upload to Hugging Face needs a login by the dataset owner.
+
+2026-12-22, 22:50 Taipei time: a new instance (`G04-upload-test`) was rented for the upload, but its connection to hosts outside Taiwan was very slow at that hour (GitHub and the copy of the backup at about 40 KB/s, against 1.7 MB/s on the afternoon of 12-21; Hugging Face itself at about 3 MB/s). The 2.0 GB backup would have needed more than 14 hours, so the instance was released after 12 minutes (0.2 credit) and the upload moved to the daytime of 2026-12-23.
 
 ## Files
 
