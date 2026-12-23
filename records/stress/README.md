@@ -53,3 +53,19 @@ Tests with the same seed and block range had exactly the same 50 start positions
 - `smoke/`: one round of `10cm_h25` run before the tests, to check that the modified range and the setting work. Not part of the results.
 - `setup/`: logs of setting up the machine. In `step1.log` the first full clone of the Isaac Lab submodule was too slow and was stopped; `step1b.log` cloned it again with `--depth 1` at the same commit.
 - `SHA256SUMS`: checksums of the logs and per-round files. The whole set was also checked against checksums made on the machine before it was released.
+
+## act_v2_200k on the ±6 cm test (2026-12-23)
+
+act_v2_200k is trained on the same data as act_v2 (toyblocks_v2), for 200,000 steps instead of 100,000 (Hugging Face `sunnyrch/act_v2_200k`, commit `b2c6ba82bd83b143fcad00195f74ca04e138b0cb`). We ran it on the same test as `6cm_h100`: `my_eval/toy_blocks_6cm_eval.py`, seed 7, 50 rounds, 100 actions per inference (`setup/test_200k.sh`). The start conditions of the 50 rounds are the same as for act_v2 (largest difference in a block position 0.05 mm).
+
+| | act_v2 | act_v2_200k |
+|---|---|---|
+| Successful rounds | 38 of 50 | 40 of 50 (95% Wilson interval 67.0% to 88.8%) |
+| Rounds with the green block on the far side (more than 3.5 cm in +y) | 0 of 11 | 2 of 11 |
+| Other rounds | 38 of 39 | 38 of 39 |
+
+- All 10 rounds that act_v2_200k failed are rounds that act_v2 failed too: 4, 16, 20, 21, 28, 30, 36, 38, 44, 49. It solved two more rounds, 14 and 40.
+- With 2 rounds changed in one direction and 0 in the other, the exact McNemar test gives p = 0.5. This test cannot tell the two models apart.
+- Training twice as long lowered the training loss from 0.0329 to 0.0243, but the weakness with the green block on the far side is still there.
+
+Files: `rollout/act_v2_200k_6cm_h100.jsonl`, `logs/stress_act_v2_200k_6cm_h100.log`, `stress_results_act_v2_200k.csv`. Machine: GlowsAI L40S `G04-upload-1223`, same image and setup as before.
