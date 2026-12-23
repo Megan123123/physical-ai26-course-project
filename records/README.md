@@ -35,7 +35,7 @@ A cell counts as covered when at least 2 episodes start in it.
 - `setup/`: scripts and package versions of the recording machine.
 - [`rollout/`](rollout/README.md): evaluation of the policies trained on the two datasets.
 - [`stress/`](stress/README.md): harder tests of act_v2 (wider block ranges), 2026-12-20 and 21.
-- [`v3/`](v3/README.md): toyblocks_v3 = toyblocks_v2 plus 119 episodes recorded on 2026-12-21 for the weakness found in the stress test. Not uploaded yet; no model trained on it yet.
+- [`v3/`](v3/README.md): toyblocks_v3 = toyblocks_v2 plus 119 episodes recorded on 2026-12-21 for the weakness found in the stress test. Uploaded on 2026-12-23: [meeggggggg/toyblocks_v3](https://huggingface.co/datasets/meeggggggg/toyblocks_v3), commit `c9dda61673b2ccceb58b95ee2d0b7884a638dddd`.
 
 ## Recording machine
 

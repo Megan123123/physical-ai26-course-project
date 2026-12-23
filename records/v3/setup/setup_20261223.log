@@ -1,0 +1,24 @@
+START 2026-12-23 03:44:02
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/glows/.local/bin
+  uv
+  uvx
+everything's installed!
+29f2302e3410f97a5407b9c4f3e369aaf21b81f7 Add training logs of act_v1 and act_v2, loss curve figure and its script
+tools exit 0 03:44:23
+Submodule 'dependencies/IsaacLab' (https://github.com/isaac-sim/IsaacLab.git) registered for path 'dependencies/IsaacLab'
+Cloning into '/home/glows/physical-ai26-course-project/dependencies/IsaacLab'...
+From https://github.com/isaac-sim/IsaacLab
+ * branch            4df6560e187f2cc66685b41b21b259f4485d0c22 -> FETCH_HEAD
+Submodule path 'dependencies/IsaacLab': checked out '4df6560e187f2cc66685b41b21b259f4485d0c22'
+submodule exit 0
+leisaac 24d3bcd3f1e4585740fc79921782c41617237812
+leisaac @ file:///home/glows/g04/leisaac/source/leisaac
+ffmpeg exit 0
+STEP2 2026-12-23 03:45:16
+venv exit 0
+v2 download exit 0 03:45:24
+200k download exit 0
+act_v2 download exit 0
+install exit 0
+ALL DONE 2026-12-23 03:52:05

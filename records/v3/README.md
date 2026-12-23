@@ -2,7 +2,7 @@
 
 `toyblocks_v3` is `toyblocks_v2` plus 119 new episodes. The new episodes aim at the weakness found in the stress test ([`../stress/`](../stress/README.md)): `act_v2` misses the green block when it starts on the far side or beyond ±6 cm.
 
-**Status on 2026-12-21:** recorded, merged and verified on the recording machine. Not uploaded to Hugging Face yet, and no model has been trained on it yet.
+**Status on 2026-12-23:** uploaded to Hugging Face as [meeggggggg/toyblocks_v3](https://huggingface.co/datasets/meeggggggg/toyblocks_v3), tag `v3`, commit `c9dda61673b2ccceb58b95ee2d0b7884a638dddd`. No model has been trained on it yet.
 
 ## What was recorded
 
@@ -45,3 +45,7 @@ GlowsAI L40S instance `G04-record-v3`, rented 2026-12-21 13:14, released the sam
 - `dataset.ttl`, `findings/`, `figures/`, `specs/`: the store made by `scripts/store.py ingest` and `verify`.
 - `logs/`: recording, merge and verification logs.
 - `toyblocks_v3_SHA256SUMS`: checksums of the files of the merged dataset.
+
+## Upload (2026-12-23)
+
+On a new GlowsAI L40S instance (`G04-upload-1223`) the 12 backed-up parts were checked against their SHA-256 sums (12 of 12), unpacked and merged again with `toyblocks_v2` (commit `9d03902942fc67d2bb0e33409b5d404b8f3812d8`) in the same order (`setup/build_v3.sh`). The result has 261 episodes and 632,925 frames. 33 of its 34 files have the same SHA-256 as the files merged on 2026-12-21 (`toyblocks_v3_SHA256SUMS`); `meta/stats.json` differs in its bytes but holds the same 448 values. `store.py verify` again reports that the coverage specifications are met. Logs: `logs/build_toyblocks_v3_20261223.log`, `logs/upload_toyblocks_v3.log`.
