@@ -1,0 +1,7 @@
+Simulator environment active: Python 3.11.16, /home/glows/physical-ai26-course-project/.venv-sim/bin/python
+START 6cm_h100 2026-12-24 10:14:52
+START public_h100 2026-12-24 10:18:52
+START 10cm_h100 2026-12-24 10:22:52
+/home/glows/g04/test_v3.sh: line 9: 54367 Killed                  python scripts/rollout.py --task="$2" --policy_type=lerobot-act --policy_checkpoint_path=checkpoints/act_v3 --policy_action_horizon=100 --num_envs=1 --device=cuda --enable_cameras --headless --eval_rounds=50 --seed="$3" > "outputs/logs/stress_act_v3_$1.log" 2>&1
+grep: outputs/logs/stress_act_v3_10cm_h100.log: No such file or directory
+10cm_h100:  2026-12-24 10:39:03
