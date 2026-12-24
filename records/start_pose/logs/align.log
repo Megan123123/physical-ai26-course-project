@@ -1,0 +1,27 @@
+first frame: distance (pixels, 320 x 240 picture) between the green block in the picture and where its recorded start position says it should be
+       n  median   p90   max
+part                        
+A     26    0.27  0.68  0.80
+B     25    0.33  0.83  1.27
+v2    25    0.21  0.42  0.55
+
+frame at which the green block starts to rise: picture minus recorded data (frames at 60 per second)
+       n  missing  median  min  max
+part                               
+A     26        0     5.0    3    6
+B     25        0     5.0    3    7
+v2    25        0     5.0    4    7
+ ep part  f_lift  f_img  lag
+215    B     387    393    6
+226    B     385    391    6
+217    B     384    391    7
+203    B     384    391    7
+ 22   v2     384    391    7
+137   v2     386    393    7
+ ep part  f_lift  f_img  lag
+159    A     388    391    3
+174    A     388    391    3
+197    A     388    391    3
+235    B     388    391    3
+249    B     388    391    3
+157    A     387    391    4

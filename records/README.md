@@ -37,6 +37,10 @@ A cell counts as covered when at least 2 episodes start in it.
 - [`stress/`](stress/README.md): harder tests of act_v2 (wider block ranges), 2026-12-20 and 21.
 - [`v3/`](v3/README.md): toyblocks_v3 = toyblocks_v2 plus 119 episodes recorded on 2026-12-21 for the weakness found in the stress test. Uploaded on 2026-12-23: [meeggggggg/toyblocks_v3](https://huggingface.co/datasets/meeggggggg/toyblocks_v3), commit `c9dda61673b2ccceb58b95ee2d0b7884a638dddd`.
 
+## Start pose (2026-12-25)
+
+[`start_pose/`](start_pose/README.md): the course recorder drops the first 5 steps of every episode, so no recorded frame shows the reset pose from which every rollout starts. Diagnosis, a warm-start check (`act_v3`: 17 instead of 7 of the first 20 public rounds) and the recording of part C with those steps kept.
+
 ## Recording machine
 
 GlowsAI L40S virtual machine, Ubuntu 24.04, NVIDIA driver 580.126.09, Isaac Sim 5.1.0, Isaac Lab 2.3.2.
@@ -51,3 +55,4 @@ Each run used `--num_demos 17 --num_envs 1`.
 - toyblocks_v1: 101, 102, 103
 - toyblocks_v2: 311, 312, 313, 321, 322, 323, 331, 332, 333, 341, 342, 343
 - toyblocks_v3, new parts: 511, 512, 513, 521, 522, 523 (part A), 531, 532, 533, 541, 542, 543 (part B)
+- part C (2026-12-25, first 5 steps kept, see `start_pose/`): 611, 612, 613, 621, 622, 623 (±6 cm), 631, 632, 633, 641, 642, 643 (±9 cm); test recording 600

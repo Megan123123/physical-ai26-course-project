@@ -1,0 +1,6 @@
+Simulator environment active: Python 3.11.16, /home/glows/physical-ai26-course-project/.venv-sim/bin/python
+trace act_v3: [Evaluation] Final success rate: 0.500  [3/6] 2026-12-24 17:08:24
+START trace act_v2 2026-12-24 17:08:24
+trace act_v2: [Evaluation] Final success rate: 1.000  [6/6] 2026-12-24 17:18:17
+START calib 2026-12-24 17:18:17
+NIGHT2 DONE 2026-12-24 17:19:30

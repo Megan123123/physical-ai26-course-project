@@ -1,0 +1,21 @@
+Loading weights from local directory
+Loading weights from local directory
+Loading weights from local directory
+episodes: 2 | predicted minus recorded over the 100 actions after frame t0: gripper tip error at the last action (end_xy), largest on the way (max_xy, max_z), cm; mean joint error (rad)
+                 end_xy  max_xy   max_z  joint_l1
+t0  model                                        
+0   act_v2        4.533   9.336   9.694     0.085
+    act_v2_200k   4.275   8.792  10.499     0.077
+    act_v3        5.444   8.413   9.947     0.085
+5   act_v2        1.936   3.279   3.042     0.020
+    act_v2_200k   1.450   2.912   3.800     0.018
+    act_v3        1.026   3.079   3.671     0.014
+100 act_v2        0.353   0.596   0.555     0.007
+    act_v2_200k   0.533   0.579   0.398     0.007
+    act_v3        0.418   0.518   0.240     0.005
+200 act_v2        0.079   0.675   1.087     0.007
+    act_v2_200k   0.248   0.567   1.426     0.008
+    act_v3        0.215   0.518   0.913     0.005
+300 act_v2        0.158   0.428   1.575     0.007
+    act_v2_200k   0.214   0.339   1.151     0.006
+    act_v3        0.113   0.291   1.682     0.004

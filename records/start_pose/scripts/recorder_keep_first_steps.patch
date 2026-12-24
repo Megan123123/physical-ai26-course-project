@@ -1,0 +1,17 @@
+diff --git a/packages/simulator/src/simulator/utils/lerobot_recorder.py b/packages/simulator/src/simulator/utils/lerobot_recorder.py
+index 8368692..22d079d 100644
+--- a/packages/simulator/src/simulator/utils/lerobot_recorder.py
++++ b/packages/simulator/src/simulator/utils/lerobot_recorder.py
+@@ -143,6 +143,12 @@ def _make_recorder_manager_class():
+             finally:
+                 leisaac_recorder.build_feature_from_env = base_build
+ 
++            # G04: leisaac drops the first 5 steps of every episode (self._skip_frames = 5), so a recorded episode never starts at the
++            # reset pose that a rollout starts from. G04_SKIP_FRAMES=0 keeps them.
++            import os
++
++            self._skip_frames = int(os.environ.get("G04_SKIP_FRAMES", self._skip_frames))
++            print(f"[G04] recorder skips the first {self._skip_frames} steps of each episode", flush=True)
+             dataset = self._dataset_file_handler._lerobot_dataset
+             # leisaac's handler raises NotImplementedError here; the collection scripts read it on resume.
+             self._dataset_file_handler.get_num_episodes = lambda: dataset.meta.total_episodes
