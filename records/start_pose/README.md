@@ -80,7 +80,7 @@ Between frame 0 and frame 1 joint 2 moves by 0.22 rad while the action stored wi
 | 3, 4 | all blocks ±9 cm | `c443a39` (branch `v3-recording`) + recorder patch | 631, 632, 633, 641, 642, 643 | 102 | 64 |
 | **Part C** (`toyblocks_v4c`) | | | | 204 | **134** |
 
-134 episodes, 325,620 frames (2,430 each); every episode's first frame is exactly the reset pose (`logs/check_start_v4c.txt`). Merged with `toyblocks_v3` it gives `toyblocks_v4` (395 episodes, 958,545 frames). `logs/toyblocks_v4c_SHA256SUMS` lists the files of the merged part C. Neither dataset is on Hugging Face (see "Status").
+134 episodes, 325,620 frames (2,430 each); every episode's first frame is exactly the reset pose (`logs/check_start_v4c.txt`). Uploaded on 2026-12-25 as [meeggggggg/toyblocks_v4c](https://huggingface.co/datasets/meeggggggg/toyblocks_v4c), commit `b60f37402394a0b947cbba5f0ff7e0aeb6c7ae17`, tags `v4c` and `v3.0`; the 17 large files on the Hub have the SHA-256 values of `logs/toyblocks_v4c_SHA256SUMS`, and the dataset can be read without logging in. Merged with `toyblocks_v3` (`records/setup/merge.py`, `toyblocks_v3` first) it gives `toyblocks_v4` (395 episodes, 958,545 frames), which was not uploaded.
 
 In these recordings the cameras deliver a new picture every second frame and the picture follows the joints by one to two frames (`logs/lag_recorded.txt`: joint 2 jumps at frame 1, both pictures change at frame 2 and then at 4, 6, 8).
 
@@ -114,11 +114,12 @@ We do not know why the pilot ends beside the block. Two things that differ from 
 
 So about 40% of a deviation of the arm from the demonstrated path is carried into the grasp point, sideways more for `act_v3` and the pilot than for `act_v2`. In scripted demonstrations the arm is always at the same place relative to the block at a given frame, so the joint positions predict the target and the model has no reason to rely on the pictures alone. This explains why a wrong start (section 3) ends in a wrong grasp point; it does not explain the size of the pilot's error.
 
-## Status (2026-12-25, 15:00 Taipei time)
+## Status (2026-12-25, 15:30 Taipei time)
 
 - The submitted model stays `act_v2` (rule 3 in [`../stress/`](../stress/README.md)): no other model is better.
 - `act_v2_200k` was not tested on the public evaluation and the ±10 cm test; the machine time went to the work above.
-- Part C and the pilot checkpoint are not published: the pilot does not work, and the machine had no Hugging Face login. Part C was copied off the machine as 7 tar parts (`toyblocks_v4c.tar.part00` to `part06`, SHA-256 in the backup's `SHA256SUMS_parts`).
+- Part C is public (section 6). The pilot checkpoint was not kept: it does not work, and its training command, settings and log are here.
+- Machine: GlowsAI L40S instance `G04-improve-1225`, rented 2026-12-25 00:07, released 15:27 Taipei time, 12.74 credits. From about 05:30 to 14:55 it could not be reached from the chat (the SSH connection had dropped); the scripts ran on by themselves until 12:47 and the machine then stood idle.
 - Not done: a model trained from scratch on `toyblocks_v4`, and a test of whether the stored action is one step late (section 5).
 
 ## Files
