@@ -1,6 +1,6 @@
 # Why act_v3 fails: rollouts start from a pose that the data never shows (2026-12-25)
 
-`act_v3` (trained on `toyblocks_v3`) solved 9 of the first 28 public rounds, `act_v2` 27 of the same 28 ([`../stress/`](../stress/README.md)). This folder holds the search for the reason. Status: the reason below is supported by a diagnostic run; the fix (new recordings and a new model) is in progress and its results will be added here.
+`act_v3` (trained on `toyblocks_v3`) solved 9 of the first 28 public rounds, `act_v2` 27 of the same 28 ([`../stress/`](../stress/README.md)). This folder holds the search for the reason. Status: the reason below is supported by a diagnostic run. A first attempt at a fix (new recordings that keep the first steps, and `act_v3` fine-tuned on them) repaired the start but not the grasp: 0 of 50 public rounds (section 7). The submitted model stays `act_v2`.
 
 ## Finding in one paragraph
 
@@ -70,13 +70,59 @@ The patch reads `G04_SKIP_FRAMES` in our recorder (`packages/simulator/src/simul
 
 Between frame 0 and frame 1 joint 2 moves by 0.22 rad while the action stored with frame 0 is still the reset pose. The arm reaches a new target within one or two steps (the calibration run shows the same in the rollout environment), so the stored action seems to be one step behind the command that moved the arm. We did not look into this further.
 
-## In progress
+### 6. Part C: 134 episodes that start at the reset pose (`logs/v4_progress.log`, `logs/rec_toyblocks_v4_w*.summary.log`)
 
-- **Part C**: 4 workers x 3 chunks x 17 attempts with `G04_SKIP_FRAMES=0` (`scripts/worker_v4.sh`, seeds 611 to 643). Workers 1 and 2 use this repository's ranges (all blocks ±6 cm), workers 3 and 4 the ranges of `toyblocks_v3` part B (±9 cm, commit `c443a39`). Started 2026-12-25 02:04 Taipei time.
-- Then (`scripts/night4.sh`): merge (`toyblocks_v4c` = part C, `toyblocks_v4` = `toyblocks_v3` + part C), a pilot fine-tune of `act_v3` on part C (40,000 steps, same settings as before), the offline check at the reset pose, and the course's rollout on the public evaluation and the ±6 cm test.
+4 workers x 3 chunks x 17 attempts with `G04_SKIP_FRAMES=0` (`scripts/worker_v4.sh`, `scripts/record_v4.sh`), 2026-12-25 02:04 to 05:09 Taipei time.
+
+| Workers | Start ranges | Code | Seeds | Attempts | Episodes kept |
+|---|---|---|---|---|---|
+| 1, 2 | all blocks ±6 cm | this repository (`1b5e3ef`) + recorder patch | 611, 612, 613, 621, 622, 623 | 102 | 70 |
+| 3, 4 | all blocks ±9 cm | `c443a39` (branch `v3-recording`) + recorder patch | 631, 632, 633, 641, 642, 643 | 102 | 64 |
+| **Part C** (`toyblocks_v4c`) | | | | 204 | **134** |
+
+134 episodes, 325,620 frames (2,430 each); every episode's first frame is exactly the reset pose (`logs/check_start_v4c.txt`). Merged with `toyblocks_v3` it gives `toyblocks_v4` (395 episodes, 958,545 frames). `logs/toyblocks_v4c_SHA256SUMS` lists the files of the merged part C. Neither dataset is on Hugging Face (see "Status").
+
+In these recordings the cameras deliver a new picture every second frame and the picture follows the joints by one to two frames (`logs/lag_recorded.txt`: joint 2 jumps at frame 1, both pictures change at frame 2 and then at 4, 6, 8).
+
+### 7. Pilot: act_v3 fine-tuned on part C does not work (`logs/pilot_train.log`, `logs/pilot_stats.txt`, `data/traces_pilot_c40k_*.npz`)
+
+`lerobot-train --policy.path=checkpoints/act_v3 --dataset.repo_id=meeggggggg/toyblocks_v4c --steps=40000 --batch_size=8 --seed=1000` on the rented L40S (`scripts/night4.sh`; video decoding with `pyav` because `torchcodec` did not load there), all other settings as in the earlier runs (`logs/pilot_train_config.json`). 40,000 steps are 0.98 epochs of part C; 55 minutes; loss 0.032 at step 200, 0.025 at the end. Fine-tuning replaces the normalisation statistics by those of part C.
+
+At the reset pose the prediction improves (2 held-out episodes, `logs/home_pilot.csv`): distance of the gripper tip from the recorded one after 100 actions 5.4 cm for `act_v3`, 2.1, 1.8, 2.3 and 2.3 cm after 10,000, 20,000, 30,000 and 40,000 steps.
+
+Course rollout (unmodified policy path, 100 actions per inference, one test at a time, per-step log on):
+
+| Test | pilot (40,000 steps) | act_v2 | act_v3 |
+|---|---|---|---|
+| Public evaluation, seed 42 | **0/50** | 49/50 | 9/28 (first 28 rounds) |
+| ±6 cm, seed 7 | **0/50** | 38/50 | 13/50 |
+| ±10 cm, seed 7 | **2/50** | 10/50 | not run |
+
+The start is fixed and the grasp is not. The pilot now sends the close command at steps 340 to 353 in the public evaluation (demonstrations: step 350), so it follows the demonstrated timing from the reset pose. But at that step the gripper tip is on average 1.00 cm to the side (0.28 to 2.27) and 1.71 cm in front of the block centre (0.93 to 2.22), against 0.15 and 0.86 cm in the demonstrations, and the gripper closes on nothing in all 50 rounds. `act_v3` after the warm start of section 4 was at 0.23 and 0.45 cm.
+
+We do not know why the pilot ends beside the block. Two things that differ from `act_v3` with the warm start are the 40,000 further steps on part C alone and the changed normalisation statistics; neither was tested separately.
+
+### 8. The models take part of the target from the joint positions (`data/state_swap.csv`, `logs/state_swap.txt`)
+
+40 episodes of `toyblocks_v3`, frame 200 (the arm is about 5 cm from the green block and moving towards it). Each model gets the recorded pictures of frame 200 together with the joint positions of frame 190 or 210, which put the gripper tip 0.95 cm further back or further on along its path. If a model located the block only in the pictures, the point above the block at which its 100 actions end would not move.
+
+| | act_v2 | act_v3 | pilot |
+|---|---|---|---|
+| Part of the shift that the end point follows (mean of both directions) | 0.36 | 0.40 | 0.42 |
+| Sideways (x): end point moves, for 0.61 cm of shift | 0.16 cm | 0.27 cm | 0.30 cm |
+| In depth (y): end point moves, for 0.71 cm of shift | 0.32 cm | 0.26 cm | 0.27 cm |
+
+So about 40% of a deviation of the arm from the demonstrated path is carried into the grasp point, sideways more for `act_v3` and the pilot than for `act_v2`. In scripted demonstrations the arm is always at the same place relative to the block at a given frame, so the joint positions predict the target and the model has no reason to rely on the pictures alone. This explains why a wrong start (section 3) ends in a wrong grasp point; it does not explain the size of the pilot's error.
+
+## Status (2026-12-25, 15:00 Taipei time)
+
+- The submitted model stays `act_v2` (rule 3 in [`../stress/`](../stress/README.md)): no other model is better.
+- `act_v2_200k` was not tested on the public evaluation and the ±10 cm test; the machine time went to the work above.
+- Part C and the pilot checkpoint are not published: the pilot does not work, and the machine had no Hugging Face login. Part C was copied off the machine as 7 tar parts (`toyblocks_v4c.tar.part00` to `part06`, SHA-256 in the backup's `SHA256SUMS_parts`).
+- Not done: a model trained from scratch on `toyblocks_v4`, and a test of whether the stored action is one step late (section 5).
 
 ## Files
 
 - `scripts/`: the diagnosis scripts as they ran on the machine (`grasp_diag.py`, `consist_diag.py`, `align_diag.py`, `offline_diag.py`, `offline_home.py`, `trace_summary.py`, `calib_summary.py`, `warm_summary.py`), the modified rollout, the run scripts (`night*.sh`, `warm.sh`) and the recording scripts.
-- `data/`: per-episode and per-prediction tables, and the per-step logs of the rollouts (first 600 steps; columns: 9 joint positions, 8 action values, x y z of the green, blue and red block).
+- `data/`: per-episode and per-prediction tables, and the per-step logs of the rollouts (first 600 steps; columns: 9 joint positions, 8 action values, x y z of the green, blue and red block), also for the pilot's 150 rounds.
 - `logs/`, `rollout/`: outputs of the scripts and the per-round logs written by the rollout.

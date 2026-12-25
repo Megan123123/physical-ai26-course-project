@@ -1,0 +1,70 @@
+RECORDING DONE 2026-12-24 21:09:47
+19:05 toyblocks_v4_w4c1 part 9 exit 0 17/17 success
+19:06 toyblocks_v4_w1c1 part 6 exit 0 17/17 success
+19:06 toyblocks_v4_w3c1 part 9 exit 0 17/17 success
+19:11 toyblocks_v4_w2c1 part 6 exit 0 17/17 success
+20:01 toyblocks_v4_w4c2 part 9 exit 0 16/17 success
+20:05 toyblocks_v4_w1c2 part 6 exit 0 17/17 success
+20:05 toyblocks_v4_w3c2 part 9 exit 0 17/17 success
+20:10 toyblocks_v4_w2c2 part 6 exit 0 14/17 success
+21:01 toyblocks_v4_w4c3 part 9 exit 0 17/17 success
+21:05 toyblocks_v4_w1c3 part 6 exit 0 15/17 success
+21:06 toyblocks_v4_w3c3 part 9 exit 0 17/17 success
+21:09 toyblocks_v4_w2c3 part 6 exit 0 16/17 success
+parts: toyblocks_v4_w1c1 toyblocks_v4_w1c2 toyblocks_v4_w1c3 toyblocks_v4_w2c1 toyblocks_v4_w2c2 toyblocks_v4_w2c3 toyblocks_v4_w3c1 toyblocks_v4_w3c2 toyblocks_v4_w3c3 toyblocks_v4_w4c1 toyblocks_v4_w4c2 toyblocks_v4_w4c3
+MERGED toyblocks_v4c episodes 134 frames 325620 tasks 2
+MERGED toyblocks_v4 episodes 395 frames 958545 tasks 2
+episodes 134 frames per episode [np.int64(2430)] | first frame minus home, largest abs (rad): 0.0
+Traceback (most recent call last):
+  File "/home/glows/g04/diag/check_start.py", line 9, in <module>
+    for f in range(8): print(f, "state", np.round(np.asarray(e["observation.state"].iloc[f])[:7], 3), "action", np.round(np.asarray(e["action"].iloc[f]), 3))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+MERGE DONE 2026-12-24 21:11:55
+Simulator environment active: Python 3.11.16, /home/glows/physical-ai26-course-project/.venv-sim/bin/python
+pilot training exit 0 2026-12-24 22:07:52
+act_v2
+act_v2_200k
+act_v3
+pilot_c10k
+pilot_c20k
+pilot_c30k
+pilot_c40k
+Loading weights from local directory
+Loading weights from local directory
+episodes: 2 | predicted minus recorded over the 100 actions after frame t0: gripper tip error at the last action (end_xy), largest on the way (max_xy, max_z), cm; mean joint error (rad)
+                end_xy  max_xy   max_z  joint_l1
+t0  model                                       
+0   act_v3       5.444   8.413   9.947     0.085
+    pilot_c10k   2.079   5.198  14.231     0.034
+    pilot_c20k   1.805   5.167  14.167     0.037
+    pilot_c30k   2.307   4.775  13.854     0.029
+    pilot_c40k   2.256   5.282  14.172     0.043
+5   act_v3       1.026   3.079   3.671     0.014
+    pilot_c10k   0.733   3.028   3.324     0.014
+    pilot_c20k   0.618   2.945   3.006     0.012
+    pilot_c30k   0.540   2.811   3.248     0.016
+    pilot_c40k   0.446   2.392   3.138     0.010
+100 act_v3       0.418   0.518   0.240     0.005
+    pilot_c10k   0.577   0.714   0.326     0.005
+    pilot_c20k   0.749   0.752   0.423     0.005
+    pilot_c30k   0.591   0.683   0.425     0.006
+    pilot_c40k   0.459   0.537   0.382     0.004
+200 act_v3       0.215   0.518   0.913     0.005
+    pilot_c10k   0.170   0.548   0.996     0.005
+    pilot_c20k   0.162   0.540   0.683     0.004
+    pilot_c30k   0.277   0.505   0.758     0.003
+    pilot_c40k   0.349   0.514   0.782     0.004
+300 act_v3       0.113   0.291   1.682     0.004
+    pilot_c10k   0.247   0.617   2.199     0.006
+    pilot_c20k   0.129   0.409   1.664     0.004
+    pilot_c30k   0.418   0.624   1.585     0.005
+    pilot_c40k   0.308   0.472   1.701     0.005
+Simulator environment active: Python 3.11.16, /home/glows/physical-ai26-course-project/.venv-sim/bin/python
+START pilot_c40k public_h100 2026-12-24 22:08:06
+pilot_c40k public_h100: [Evaluation] Final success rate: 0.000  [0/50] 2026-12-25 00:18:52
+START pilot_c40k 6cm_h100 2026-12-25 00:18:52
+pilot_c40k 6cm_h100: [Evaluation] Final success rate: 0.000  [0/50] 2026-12-25 02:30:41
+START pilot_c40k 10cm_h100 2026-12-25 02:30:41
+pilot_c40k 10cm_h100: [Evaluation] Final success rate: 0.040  [2/50] 2026-12-25 04:47:07
+NIGHT4 DONE 2026-12-25 04:47:07

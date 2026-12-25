@@ -1,0 +1,6 @@
+episode 0: joint 2 by frame: [-0.785 -0.568 -0.575 -0.577 -0.577 -0.575 -0.573 -0.571 -0.569 -0.567]
+   wrist: mean abs difference to the picture of frame 0, frames 0-9: [ 0.   0.  26.3 26.3 29.8 29.8 32.4 32.4 34.  34. ]
+   front: mean abs difference to the picture of frame 0, frames 0-9: [0.  0.  4.3 4.3 4.8 4.8 5.3 5.3 5.6 5.6]
+episode 1: joint 2 by frame: [-0.785 -0.577 -0.574 -0.567 -0.56  -0.552 -0.544 -0.537 -0.531 -0.526]
+   wrist: mean abs difference to the picture of frame 0, frames 0-9: [ 0.   0.  25.3 25.3 30.  30.  31.5 31.5 32.7 32.7]
+   front: mean abs difference to the picture of frame 0, frames 0-9: [0.  0.  4.3 4.3 4.9 4.9 5.6 5.6 5.9 5.9]

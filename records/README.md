@@ -39,7 +39,7 @@ A cell counts as covered when at least 2 episodes start in it.
 
 ## Start pose (2026-12-25)
 
-[`start_pose/`](start_pose/README.md): the course recorder drops the first 5 steps of every episode, so no recorded frame shows the reset pose from which every rollout starts. Diagnosis, a warm-start check (`act_v3`: 17 instead of 7 of the first 20 public rounds) and the recording of part C with those steps kept.
+[`start_pose/`](start_pose/README.md): the course recorder drops the first 5 steps of every episode, so no recorded frame shows the reset pose from which every rollout starts. Diagnosis, a warm-start check (`act_v3`: 17 instead of 7 of the first 20 public rounds), the recording of part C with those steps kept (134 episodes) and a pilot fine-tune of `act_v3` on it, which fixed the start but not the grasp (0 of 50 public rounds). The submitted model stays `act_v2`.
 
 ## Recording machine
 
