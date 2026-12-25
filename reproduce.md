@@ -2,7 +2,7 @@
 
 Group: G04 (the members are listed in report.pdf).
 
-Task: `HCIS-ToyBlocksCollection-SingleArm-v0`. Policy: ACT (`--policy.type=act`), trained twice with the same settings on two versions of our dataset. Our best checkpoint is act_v2.
+Task: `HCIS-ToyBlocksCollection-SingleArm-v0`. Policy: ACT (`--policy.type=act`), trained with the same settings on versions of our dataset. **The submitted checkpoint is act_v2** (`sunnyrch/act_v2`, commit `7febf99f9846d6f9b7c03b77460dfb1eefb7c5a7`). Steps 1 to 5 reproduce it and its predecessor act_v1. Step 6 lists the later experiments, none of which gave a better checkpoint.
 
 ## Links
 
@@ -12,6 +12,7 @@ Task: `HCIS-ToyBlocksCollection-SingleArm-v0`. Policy: ACT (`--policy.type=act`)
 - Checkpoint v1: https://huggingface.co/sunnyrch/act_v1 (commit `33bbf31a90ef118404e576103b84bd43a627637c`)
 - Checkpoint v2: https://huggingface.co/sunnyrch/act_v2 (commit `7febf99f9846d6f9b7c03b77460dfb1eefb7c5a7`)
 - Records of every step: [records/](records/README.md)
+- Later experiments (step 6): datasets [toyblocks_v3](https://huggingface.co/datasets/meeggggggg/toyblocks_v3) (commit `c9dda61673b2ccceb58b95ee2d0b7884a638dddd`) and [toyblocks_v4c](https://huggingface.co/datasets/meeggggggg/toyblocks_v4c) (commit `b60f37402394a0b947cbba5f0ff7e0aeb6c7ae17`); checkpoints [act_v2_200k](https://huggingface.co/sunnyrch/act_v2_200k) (commit `b2c6ba82bd83b143fcad00195f74ca04e138b0cb`) and [act_v3](https://huggingface.co/sunnyrch/act_v3) (commit `d096d3d9743873178be9c6415e1636db8dc1b0fa`)
 
 ## Files we changed or added
 
@@ -142,3 +143,18 @@ python scripts/store.py compare --store stores/toyblocks_v2 \
 ```
 
 Our logs, the outcome of every round and filmed rounds are in [records/rollout/](records/rollout/README.md).
+
+## 6. Later experiments (not needed for the submitted checkpoint)
+
+All tests below use the unmodified `scripts/rollout.py` with `--num_envs=1`, one test at a time, unless a line says otherwise.
+
+| Experiment | How | Result | Record |
+|---|---|---|---|
+| Harder tests of act_v2 | `my_eval/run_stress.sh checkpoints/act_v2 50` (blocks within ±6 cm and ±10 cm, seed 7; 100 and 25 actions per inference) | ±6 cm 38/50, ±10 cm 10/50; with 25 actions per inference 16/50 and 4/50, public 14/50 | [records/stress/](records/stress/README.md) |
+| act_v2_200k | the command of step 4 on toyblocks_v2 with `--steps=200000` | ±6 cm 40/50 (act_v2 38/50); public evaluation and ±10 cm not run | [records/stress/](records/stress/README.md), [records/training/](records/training/README.md) |
+| toyblocks_v3 and act_v3 | toyblocks_v2 plus 119 episodes with the green block on the far side or all blocks within ±9 cm (branch `v3-recording`, seeds in [records/README.md](records/README.md)); the command of step 4 with `--steps=200000` | public 9/28 (act_v2 27/28 on the same rounds), ±6 cm 13/50 | [records/v3/](records/v3/README.md), [records/stress/](records/stress/README.md) |
+| Why act_v3 fails | per-step rollout log and offline predictions (`records/start_pose/scripts/`) | the recorder drops the first 5 steps of each episode, so no recorded frame shows the reset pose from which a rollout starts | [records/start_pose/](records/start_pose/README.md) |
+| Warm start (diagnostic, not the course rollout) | `records/start_pose/scripts/rollout_g04diag.py` with `G04_WARM="5:1.5"` | act_v3: 17 of the first 20 public rounds instead of 7 | [records/start_pose/](records/start_pose/README.md) |
+| toyblocks_v4c and a fine-tuned act_v3 | recording with `records/start_pose/scripts/recorder_keep_first_steps.patch` and `G04_SKIP_FRAMES=0` (134 episodes); `lerobot-train --policy.path=checkpoints/act_v3 --dataset.repo_id=meeggggggg/toyblocks_v4c --steps=40000 --batch_size=8 --seed=1000` | public 0/50, ±6 cm 0/50, ±10 cm 2/50; checkpoint not kept | [records/start_pose/](records/start_pose/README.md) |
+
+Loss curves of the four training runs from their logged values: [records/training/](records/training/README.md).
